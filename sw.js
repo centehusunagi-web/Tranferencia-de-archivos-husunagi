@@ -1,6 +1,6 @@
 // Primero lo guardado: la app instalada abre aunque no haya internet o el sitio ya no exista.
 // Cada versión nueva trae otro nombre de CACHE y reemplaza todos los archivos juntos.
-const VERSION = 'd72499945a', CACHE = `mudanza-${VERSION}`;
+const VERSION = 'bb00bf5d85', CACHE = `mudanza-${VERSION}`;
 const ARCHIVOS = ['./', 'manifest.json'];
 // La página lleva escrita su versión. Si el sitio todavía entrega la anterior, no se guarda nada y se prueba otra vez al volver a abrir.
 async function guardar() {
