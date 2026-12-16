@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mudanza</title>
 <meta name="description" content="Pase los archivos del celular o de la PC a la tarjeta de memoria. Comprueba cada copia antes de borrar el original.">
+<meta name="version" content="d72499945a">
 <meta name="theme-color" content="#ffd21f">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'; script-src 'self' 'unsafe-inline'; worker-src 'self' blob:; manifest-src 'self'; connect-src 'self'">
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icono-192.png" type="image/png">
-<link rel="apple-touch-icon" href="icono-192.png">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADABAMAAACg8nE0AAAAMFBMVEUXFAz/0h/////EoRqLcxVSUEqDbRQvKRbIx8blvB1ZShG/vryihhfs7OuZmJR7eXUze8dkAAAACXBIWXMAABYlAAAWJQFJUiTwAAACA0lEQVR42u3aQUsCQRQH8AfmblYUXRKhUxAEYVsIQbf6BhJ07NBFqFMSREJC+Alcgs59hAg6dcmvEIRX6dol+gTpjti27jizzHsR8n+HET3MjzdPdkbn0bJwEAAAAAAAAAAAAAAAAAAAAPBXQOm2oo89d+DunCbFZegIrJIhLhyBFxPgh05AiYxx4gSsmIG6E1A0AwUnoN2fYa5WO9OPlHMGBot8rx0dge0+sNN/3deOAAAAAAAAABPQiXYu3cgAXFcqu/qRATAEAAAAAEwf8PEcxVPsI48VaK1FsZ7pZ6Yr4EkDxhScAU8aMKXgDnjSgCEFBsCTBianwAF40sDEFFiAHAAAAACYgQNhYMb5aeofRTEEAvXOLgFLYDh1PAK7BCyXqDkO9OwSsATyY/Nv/qwQy6niKwl0mYHFxPzlKjNAiTLHv6o8QKLMn+xA/lVTYi6ADuPAjQAQL3P51w1kyHR0fEwvMVGDCbhKL7HpvtEe8Edl3ko8TRtMZ9NRmR+yXJlmAJZSS2xKIcuG866AN7Etc1YBVTFAlTkgMYCO00rMCQz2nQ0SBAZl7ooC82kl5gT8VkCiADV7wkCehAECAAAAgKkD2rZA4b8CRVugLtcG5/a/ackWCMVaEVUsyDVTquiItYOqo8ypWEOr6moN0VQMAAAAAAAAAAAAAAAAAACmBvgGWqSGNddgxOwAAAAASUVORK5CYII=" type="image/png">
 <!-- Letra de los títulos: Anton, licencia SIL Open Font License 1.1 -->
 <style>
 @font-face{font-family:Anton;src:url(data:font/woff;base64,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) format("woff")}
@@ -212,7 +212,7 @@ body[data-fase=moviendo] h1{font-size:clamp(32px,10.4vw,56px);white-space:nowrap
     <legend><h2>Qué hacer con los originales</h2></legend>
     <div class="modos">
       <label class="modo"><input type="radio" name="modo" id="modoMover" value="mover" checked><span><b>Mover</b><span>Libera espacio. Primero copia todo, después compara cada copia con su original y recién ahí lo borra.</span></span></label>
-      <label class="modo"><input type="radio" name="modo" id="modoCopiar" value="copiar"><span><b>Copiar</b><span>Deja los originales donde están.</span></span></label>
+      <label class="modo"><input type="radio" name="modo" id="modoCopiar" value="copiar"><span><b>Copiar</b><span>Deja los originales donde están. Es más rápido, porque revisa solo partes de cada copia. Si después los piensa borrar, use Mover.</span></span></label>
     </div>
   </fieldset>
 
@@ -238,13 +238,13 @@ body[data-fase=moviendo] h1{font-size:clamp(32px,10.4vw,56px);white-space:nowrap
       <div data-si="pc"><p>Agregue todas las que quiera, una por una. Chrome y Edge no dejan elegir enteras Documentos, Descargas ni Escritorio: agregue las carpetas que tienen adentro, o use <b>Agregar archivos sueltos</b>.</p><p>Un celular conectado por cable no aparece como carpeta en el navegador. Abra Mudanza en el celular, o ponga la tarjeta en la PC.</p></div>
     </details>
     <details><summary>Cómo elegir la tarjeta</summary>
-      <div data-si="android"><ol><li>Toque <b>Elegir tarjeta</b> y después <b>☰</b>.</li><li>Elija el nombre de la tarjeta SD, no el del celular.</li><li>Cree una carpeta, por ejemplo <b>Respaldo</b>, y entre en ella.</li><li>Toque <b>Usar esta carpeta</b> y después <b>Permitir</b>.</li></ol></div>
+      <div data-si="android"><ol><li>Toque <b>Elegir tarjeta</b> y después <b>☰</b>.</li><li>Elija el nombre de la tarjeta SD, no el del celular.</li><li>Cree una carpeta, por ejemplo <b>Respaldo</b>, y entre en ella.</li><li>Toque <b>Usar esta carpeta</b> y después <b>Permitir</b>.</li></ol><p>Si su celular no tiene ranura, enchufe un lector de tarjetas o un pendrive USB-C: aparece en la misma lista. No elija una cuenta de Drive, porque el original podría borrarse antes de que la copia termine de subirse.</p></div>
       <div data-si="pc"><p>Ponga la tarjeta en la PC, con un lector si hace falta. Use <b>Elegir tarjeta</b> y búsquela como una unidad más. También sirve un pendrive o un disco externo.</p></div>
     </details>
     <details><summary>Si se corta a la mitad</summary><p>Los originales que faltaban siguen en su lugar, porque cada uno se borra recién cuando su copia se volvió a leer y salió idéntica. Elija las mismas carpetas y la app sigue con lo que falta. Si la tarjeta se llena, la app se detiene y le avisa.</p></details>
     <details><summary>Qué cambia en las copias</summary><p>Quedan con la fecha de hoy. Las fotos de la cámara guardan su fecha adentro, pero las de WhatsApp pueden aparecer como nuevas en la galería. La fecha original queda anotada en el registro que se guarda en la tarjeta.</p></details>
     <details><summary>Qué no se pasa</summary><p>Las aplicaciones, los archivos ocultos y lo que está en la papelera. Las tarjetas en formato FAT32 tampoco aceptan archivos de más de 4 GB.</p></details>
-    <p class="pie" style="margin-top:16px">Todo pasa dentro de su aparato: Mudanza no sube nada a internet. Una tarjeta puede fallar, así que guarde otra copia de lo más importante.</p>
+    <p class="pie" style="margin-top:16px">Todo pasa dentro de su aparato: Mudanza no sube nada a internet. Una tarjeta puede fallar, así que guarde otra copia de lo más importante.<br>Versión 2</p>
   </div>
 
   <div id="barra" hidden><button id="cta"></button></div>
@@ -267,7 +267,11 @@ const ANDROID = /Android/i.test(ua);
 const IOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const EMBEBIDA = window.self !== window.top;
 const PUEDE = !EMBEBIDA && 'showDirectoryPicker' in window;
-const TROZO = 4 << 20;          // se copia y se compara de a 4 MB
+const TROZO = 16 << 20;         // se copia de a 16 MB, sin pasar los datos por el código de la app: lo hace el navegador
+const PAR = 32 << 20;           // se compara de a 32 MB, en varios hilos a la vez
+const CHICO = 12 << 20;         // los archivos más chicos que esto se copian siempre de a varios juntos
+const RAPIDA = 3.5e4;           // bytes por milisegundo: con una tarjeta más rápida que esto, los pesados también van de a varios
+const EN_VUELO = 12e8;          // tope de lo que se copia a la vez, porque Chrome guarda cada archivo de paso en la memoria del aparato
 const FIJO = 2e5;               // peso extra por archivo, para que el avance no engañe con muchos chicos
 const GIGA4 = 2 ** 32 - 1;      // tope por archivo en tarjetas FAT32
 const carga = it => it.tam + FIJO;
@@ -302,6 +306,11 @@ function falta(ms) {
   if (min < 90) return `Faltan unos ${min} minutos`;
   return `Faltan unas ${nf1.format(min / 60)} horas`;
 }
+function tardo(ms) {
+  const seg = Math.max(1, Math.round(ms / 1000)), min = Math.floor(seg / 60), de = (n, u) => `${num(n)} ${u}${n === 1 ? '' : 's'}`;
+  if (seg < 60) return de(seg, 'segundo');
+  return min < 60 ? de(min, 'minuto') + (seg % 60 ? ` y ${de(seg % 60, 'segundo')}` : '') : de(Math.floor(min / 60), 'hora') + (min % 60 ? ` y ${de(min % 60, 'minuto')}` : '');
+}
 const TAB = String.fromCharCode(9), SALTO = String.fromCharCode(13, 10), BARRA = String.fromCharCode(92), PROHIBIDOS = '*/:<>?|' + String.fromCharCode(34) + BARRA;
 const dos = n => String(n).padStart(2, '0');
 const fechaHora = d => `${dos(d.getDate())}/${dos(d.getMonth() + 1)}/${d.getFullYear()} ${dos(d.getHours())}:${dos(d.getMinutes())}`;
@@ -309,9 +318,12 @@ const nombreDe = dir => dir.name.split(BARRA).join('').replace(/[/:]+$/, '').tri
 const nombrar = dir => nombreDe(dir) || 'la tarjeta';
 // Caracteres que las tarjetas FAT y exFAT no aceptan en un nombre
 const nombreSeguro = n => [...n].map(c => c < ' ' || c === String.fromCharCode(127) || PROHIBIDOS.includes(c) ? '_' : c).join('').replace(/[. ]+$/, m => '_'.repeat(m.length)) || '_';
+const llave = n => n.normalize('NFKC').toUpperCase().toLowerCase().replace(/\p{DI}/gu, '');   // dos nombres con la misma llave pueden ser el mismo archivo para la tarjeta
 const numerado = (n, i) => { const p = n.lastIndexOf('.'); return p > 0 ? `${n.slice(0, p)} (${i})${n.slice(p)}` : `${n} (${i})`; };
 
 function decir(t) { $('mensajeTexto').textContent = t; $('mensaje').hidden = !t; if (!t) return; const y = $('mensaje').getBoundingClientRect().top; if (y < 0 || y > innerHeight - 120) $('mensaje').scrollIntoView({block: 'center', behavior: 'smooth'}); }
+
+const dormir = ms => new Promise(r => setTimeout(r, ms));
 
 /* ---------- Memoria de la última vez (solo en este aparato) ---------- */
 const bd = {
@@ -320,11 +332,24 @@ const bd = {
   leer(k) { return this.usar('readonly', s => s.get(k)); },
   guardar(k, v) { return this.usar('readwrite', s => s.put(v, k)); },
 };
-// Archivo que se estaba escribiendo: si la app se cierra de golpe, la copia cortada se reconoce y se rehace
+// Archivos que se estaban escribiendo: si la app se cierra de golpe, las copias cortadas se reconocen y se rehacen.
+// Se anotan en la base de datos, porque localStorage tarda varios segundos en guardar de verdad.
 const enCurso = {
-  poner(v) { try { v ? localStorage.setItem('enCurso', v) : localStorage.removeItem('enCurso'); } catch {} },
-  es(v) { try { return localStorage.getItem('enCurso') === v; } catch { return false; } },
+  lista: new Set(), viejos: new Set(), guardando: false, falta: false,
+  async cargar() {
+    for (const v of await bd.leer('enCurso') || []) this.viejos.add(v);
+    try { const v = localStorage.getItem('enCurso'); if (v) { this.viejos.add(v); localStorage.removeItem('enCurso'); } } catch {}   // la versión 1 lo anotaba ahí
+    for (const v of this.viejos) this.lista.add(v);
+  },
+  async anotar() {
+    this.falta = true; if (this.guardando) return;
+    this.guardando = true; while (this.falta) { this.falta = false; await bd.guardar('enCurso', [...this.lista]); await dormir(250); } this.guardando = false;
+  },
+  poner(v) { this.lista.add(v); this.anotar(); },
+  sacar(v) { if (this.lista.delete(v)) this.anotar(); },
+  es(v) { return this.lista.has(v); },
 };
+enCurso.listo = enCurso.cargar().catch(() => {});
 function recordar() {
   if (S.demo || !S.destino) return;
   const dirs = S.fuentes.filter(f => !f.suelta).map(f => f.dir);
@@ -449,117 +474,236 @@ async function compuerta() {
   if (!m.cancelar && m.pausa) await m.pausa.promesa;
   if (m.cancelar) throw CANCELADO;
 }
-function mismosBytes(x, y) {
-  if (x.byteLength !== y.byteLength) return false;
-  const n = x.byteLength >>> 2, p = new Uint32Array(x, 0, n), q = new Uint32Array(y, 0, n);
+function mismosBytes(x, y, largo) {
+  const n = largo >>> 2, p = new Uint32Array(x, 0, n), q = new Uint32Array(y, 0, n);
   for (let i = 0; i < n; i++) if (p[i] !== q[i]) return false;
-  const r = new Uint8Array(x, n * 4), s = new Uint8Array(y, n * 4);
+  const r = new Uint8Array(x, n * 4, largo - n * 4), s = new Uint8Array(y, n * 4, largo - n * 4);
   for (let i = 0; i < r.length; i++) if (r[i] !== s[i]) return false;
   return true;
 }
+async function compararAca(a, b, avance) {
+  if (a.size !== b.size) return false;
+  const [x, y] = await Promise.all([a.arrayBuffer(), b.arrayBuffer()]);
+  if (x.byteLength !== a.size || y.byteLength !== a.size || !mismosBytes(x, y, a.size)) return false;
+  avance?.(a.size); return true;
+}
+// Lo que corre en cada hilo. Lee los dos archivos siempre sobre la misma memoria, que es bastante más rápido que pedir memoria nueva cada vez.
+// «enUso» no es un adorno: si nada más apunta a una lectura, la limpieza de memoria de Chrome la borra a mitad de camino y la espera no termina nunca.
+function hilo() {
+  const P = 2 << 20; let X, Y, turno = Promise.resolve();
+  self.enUso = new Set();
+  const llenar = async (r, m, n) => { for (let o = 0; o < n;) { const {value, done} = await r.read(new Uint8Array(m, o, n - o)); if (done) throw new Error('corto'); m = value.buffer; o += value.byteLength; } return m; };
+  const conTope = p => { let t; return Promise.race([p, new Promise((_, mal) => { t = setTimeout(() => mal(new Error('colgado')), 30000); })]).finally(() => clearTimeout(t)); };
+  const comparar = async (a, b, avance) => {
+    const uso = {a, b}; let o = 0;
+    if (a.size !== b.size) return false;
+    enUso.add(uso);
+    try {
+      uso.sa = a.stream(); uso.sb = b.stream(); uso.ra = uso.sa.getReader({mode: 'byob'}); uso.rb = uso.sb.getReader({mode: 'byob'}); X ??= new ArrayBuffer(P); Y ??= new ArrayBuffer(P);
+      while (o < a.size) {
+        const n = Math.min(P, a.size - o);
+        [X, Y] = await conTope(Promise.all([llenar(uso.ra, X, n), llenar(uso.rb, Y, n)]));
+        if (!mismosBytes(X, Y, n)) return false;
+        o += n; avance(n);
+      }
+      return true;
+    } catch { X = Y = null; }
+    finally { uso.ra?.cancel().catch(() => {}); uso.rb?.cancel().catch(() => {}); enUso.delete(uso); }
+    return compararAca(a.slice(o), b.slice(o), avance);   // navegador más viejo, o no se pudo leer: de la forma común, que además dice qué pasó
+  };
+  onmessage = ({data: {n, a, b}}) => { turno = turno.then(() => comparar(a, b, av => postMessage({n, av}))).then(ok => postMessage({n, ok}), e => postMessage({n, error: e.name, texto: e.message})); };   // de a uno, porque comparten memoria
+}
+// Varios hilos comparan a la vez: la pantalla no se traba y los archivos pesados tardan menos
+const hilos = {
+  cuantos: navigator.deviceMemory < 3 ? 2 : Math.max(2, Math.min(4, (navigator.hardwareConcurrency || 4) - 1)), todos: null, esperan: new Map(), n: 0,
+  abrir() {
+    if (this.todos) return;
+    this.todos = [];
+    try {
+      const u = URL.createObjectURL(new Blob([[mismosBytes, compararAca, hilo].join(SALTO), SALTO, 'hilo();'], {type: 'text/javascript'}));
+      for (let i = 0; i < this.cuantos; i++) {
+        const w = new Worker(u); w.tareas = 0;
+        w.onmessage = ({data: {n, av, ok, error, texto}}) => {
+          const e = this.esperan.get(n); if (!e) return;
+          if (av) return e.avance?.(av);
+          this.esperan.delete(n); w.tareas--; error ? e.mal(new DOMException(texto, error)) : e.bien(ok);
+        };
+        w.onerror = () => { this.todos = []; for (const e of this.esperan.values()) compararAca(e.a, e.b, e.avance).then(e.bien, e.mal); this.esperan.clear(); };   // sin hilos también funciona
+        this.todos.push(w);
+      }
+    } catch { this.todos = []; }
+  },
+  cerrar() { for (const w of this.todos || []) w.terminate(); this.todos = null; this.esperan.clear(); },
+  comparar(a, b, avance) {
+    this.abrir();
+    if (!this.todos.length || a.size < 65536) return compararAca(a, b, avance);
+    const n = ++this.n, w = this.todos.reduce((x, y) => y.tareas < x.tareas ? y : x); w.tareas++;
+    return new Promise((bien, mal) => { this.esperan.set(n, {a, b, avance, bien, mal}); w.postMessage({n, a, b}); });
+  },
+};
 async function iguales(a, b, avance) {
   if (a.size !== b.size) return false;
-  for (let o = 0; o < a.size; o += TROZO) {
+  const pend = new Set(); let ok = true, mal = null;
+  for (let o = 0; o < a.size && ok && !mal; o += PAR) {
+    while (pend.size >= hilos.cuantos) await Promise.race(pend);
     await compuerta();
-    const [x, y] = await Promise.all([a.slice(o, o + TROZO).arrayBuffer(), b.slice(o, o + TROZO).arrayBuffer()]);
-    if (!mismosBytes(x, y)) return false;
-    avance?.(x.byteLength);
+    const t = hilos.comparar(a.slice(o, o + PAR), b.slice(o, o + PAR), avance).then(si => { if (!si) ok = false; }, e => { mal ??= e; }).finally(() => pend.delete(t));
+    pend.add(t);
   }
-  return true;
+  await Promise.all(pend);
+  if (mal) throw mal;
+  return ok;
 }
-async function escribir(salida, archivo, avance) {
-  const w = await salida.createWritable();
+// Control rápido, solo para cuando el original se queda: el tamaño, el principio, el final y ocho partes del medio
+async function parecidos(a, b) {
+  if (a.size !== b.size) return false;
+  if (a.size <= 4 << 20) return hilos.comparar(a, b);
+  const M = 256 << 10, partes = [0, a.size - M, ...Array.from({length: 8}, (_, i) => Math.floor((a.size - M) * (i + .5) / 8))];
+  return (await Promise.all(partes.map(o => hilos.comparar(a.slice(o, o + M), b.slice(o, o + M))))).every(Boolean);
+}
+async function escribir(it, archivo, avance) {
+  const m = S.marcha, pesado = archivo.size > CHICO, inicio = performance.now(), w = await it.hCopia.createWritable();
   try {
     for (let o = 0; o < archivo.size; o += TROZO) {
       await compuerta();
-      const b = await archivo.slice(o, o + TROZO).arrayBuffer();
+      const b = archivo.slice(o, o + TROZO);
       await w.write(b);
-      avance(b.byteLength);
+      avance(b.size * .4);
     }
   } catch (e) { await w.abort().catch(() => {}); throw e; }
-  paso('Guardando en la tarjeta');
-  await w.close();
-}
-async function carpeta(partes) {
-  const m = S.marcha; let clave = '', dir = S.destino.dir;
-  for (const p of partes) {
-    clave += `/${p}`;
-    let c = m.carpetas.get(clave);
-    for (let n = 0; !c; n++) {
-      try { c = await dir.getDirectoryHandle(n ? `${p} (${n})` : p, {create: true}); }
-      catch (e) { if (e.name !== 'TypeMismatchError') throw e; }
-    }
-    m.carpetas.set(clave, c); dir = c;
+  // Al cerrar, el navegador pasa el archivo a su lugar definitivo y no informa el avance: se estima con la velocidad de los anteriores,
+  // y cuanto más se pasa de lo estimado, más despacio sube
+  if (pesado) paso('Guardando en la tarjeta', it);
+  const t0 = performance.now(), dura = archivo.size / m.velCierre; let puesto = 0;
+  const reloj = pesado && setInterval(() => { const x = (performance.now() - t0) / dura, f = x / (1 + x ** 4) ** .25 * .6 * archivo.size; avance(f - puesto); puesto = f; }, 250);
+  try { await w.close(); } catch (e) { await w.abort().catch(() => {}); throw e; } finally { clearInterval(reloj); }
+  if (pesado) {
+    const t = performance.now();
+    m.velCierre = m.velCierre * .4 + archivo.size / Math.max(1, t - t0) * .6;
+    m.rapida = archivo.size / Math.max(1, t - inicio) * m.vivos > RAPIDA;
   }
-  return dir;
+  avance(archivo.size * .6 - puesto);
 }
-// Busca un nombre libre. Nunca pisa un archivo que ya estaba, salvo una copia vacía o cortada por la propia app.
-async function hueco(dir, it, archivo, clave) {
+// Carpeta de la tarjeta y los nombres que ya tiene, leídos una sola vez: en Android cada búsqueda por nombre recorre la carpeta entera
+function carpeta(partes) {
+  const m = S.marcha; let clave = '', c = m.raiz ??= Promise.resolve({dir: S.destino.dir, ruta: []});
+  for (const p of partes) {
+    clave += `/${llave(p)}`; const padre = c, esta = clave;
+    c = m.carpetas.get(esta);
+    if (!c) {
+      m.carpetas.set(esta, c = (async () => {
+        const {dir, ruta, nombres: arriba} = await padre; let d, como;
+        for (let n = 0; !d; n++) { como = n ? `${p} (${n})` : p; try { d = await dir.getDirectoryHandle(como, {create: true}); } catch (e) { if (e.name !== 'TypeMismatchError') throw e; } }
+        arriba?.set(llave(como), 'carpeta');
+        const nombres = new Map(), aqui = [...ruta, como], sobras = [];
+        for await (const [k, h] of d.entries()) {
+          nombres.set(llave(k), h.kind === 'directory' ? 'carpeta' : 'disco');
+          // En la PC, si la app se cerró de golpe, Chrome deja a medio escribir un archivo temporal con el mismo nombre
+          if (k.endsWith('.crswap') && [k.slice(0, -7), k.slice(0, -7).replace(/[.][0-9]+$/, '')].some(b => enCurso.viejos.has([S.destino.nombre, ...aqui, b].join('/')))) sobras.push(k);
+        }
+        for (const k of sobras) await d.removeEntry(k).then(() => nombres.delete(llave(k)), () => {});
+        return {dir: d, nombres, usos: new Map(), ruta: aqui};
+      })());
+      c.catch(() => m.carpetas.delete(esta));   // si falló, el próximo archivo lo intenta de nuevo
+    }
+  }
+  return c;
+}
+// Busca un nombre libre, lo reserva y crea el archivo vacío. Nunca pisa uno que ya estaba, salvo una copia vacía o cortada por la propia app.
+// En la lista de nombres, cada uno es «carpeta», «disco» (ya estaba al empezar), «propio» (lo escribió o lo aprovechó esta mudanza) o una promesa (se está escribiendo).
+async function hueco(c, it, archivo, clave) {
   const limpio = nombreSeguro(it.nombre);
   for (let n = 0; ; n++) {
-    const nombre = n ? numerado(limpio, n) : limpio;
-    let h;
-    try { h = await dir.getFileHandle(nombre); }
-    catch (e) {
-      if (e.name === 'TypeMismatchError') continue;
-      if (e.name === 'NotFoundError' || !(await figura(dir, nombre))) return {nombre, estado: 'libre'};
-      throw e;
-    }
-    const hay = await h.getFile();
-    if (hay.size === archivo.size) { paso('Ya hay uno con ese nombre: comparando'); if (await iguales(archivo, hay)) return {nombre, estado: 'igual'}; }
-    else if (hay.size === 0) return {nombre, estado: 'cortada'};
-    else if (hay.size < archivo.size && enCurso.es(`${clave}/${nombre}`) && await iguales(archivo.slice(0, hay.size), hay)) return {nombre, estado: 'cortada'};
+    const nombre = n ? numerado(limpio, n) : limpio, k = llave(nombre);
+    const reservar = async estado => {
+      let listo; c.nombres.set(k, new Promise(r => listo = r));
+      const soltar = quedo => { quedo ? c.nombres.set(k, 'propio') : c.nombres.delete(k); listo(); };
+      try {
+        const h = await c.dir.getFileHandle(nombre, {create: true});
+        if (estado === 'cortada' || !(await h.getFile().then(f => f.size, () => 0))) return {nombre, k, estado, h, soltar};
+      } catch (e) {
+        if (e.name === 'TypeMismatchError') { c.nombres.set(k, 'carpeta'); listo(); return null; }
+        soltar(estado === 'cortada'); throw e;
+      }
+      soltar(true); return null;                                              // la tarjeta lo tomó por otro archivo que ya tenía: no se toca
+    };
+    while (c.nombres.get(k) instanceof Promise) await c.nombres.get(k);       // otro archivo con ese nombre se está copiando ahora
+    const hay = c.nombres.get(k);
+    if (!hay) { const x = await reservar('libre'); if (x) return x; continue; }
+    if (hay === 'carpeta') continue;
+    let f;
+    try { f = await (await c.dir.getFileHandle(nombre)).getFile(); } catch { continue; }   // está, pero no se puede leer con ese nombre: se busca otro
+    let igual = false, cortada = false;
+    if (f.size === archivo.size) { paso('Ya hay uno con ese nombre: comparando', it); igual = await iguales(archivo, f); }
+    else if (hay === 'disco' && f.size < archivo.size) cortada = !f.size || (enCurso.es(`${clave}/${nombre}`) && await iguales(archivo.slice(0, f.size), f));
+    if (!igual && !cortada) continue;
+    if (c.nombres.get(k) !== hay) { n--; continue; }                          // mientras se comparaba, otro lo tomó: se mira de nuevo
+    if (cortada) { const x = await reservar('cortada'); if (x) return x; continue; }
+    c.nombres.set(k, 'propio'); return {nombre, k, estado: 'igual'};
   }
 }
-async function figura(dir, nombre) { for await (const k of dir.keys()) if (k.toLowerCase() === nombre.toLowerCase()) return true; return false; }
-// La copia se vuelve a abrir por su nombre. Si el sistema le puso otro, se usa el acceso directo.
-const abrirCopia = async it => { try { return await (await it.dir.getFileHandle(it.nombreCopia)).getFile(); } catch (e) { if (it.hCopia) return it.hCopia.getFile(); throw e; } };
-const tirarCopia = it => it.dir.removeEntry(it.nombreCopia).catch(() => it.hCopia?.remove?.()).catch(() => {});
+// Se usa el acceso directo a la copia. Si el sistema no lo reconoce, o no tiene el tamaño que debería, se busca por su nombre.
+async function abrirCopia(it) {
+  let x = null;
+  try { x = {h: it.hCopia, f: await it.hCopia.getFile()}; if (x.f.size === it.tam) return x; } catch {}
+  try { const h = await it.dir.getFileHandle(it.nombreCopia); return {h, f: await h.getFile()}; } catch (e) { if (x) return x; throw e; }
+}
+async function tirarCopia(it) {   // dice si la copia de verdad ya no está
+  try { if (it.hCopia.remove) { await it.hCopia.remove(); return true; } } catch (e) { if (e.name === 'NotFoundError') return true; }
+  return it.dir.removeEntry(it.nombreCopia).then(() => true, e => e.name === 'NotFoundError');
+}
 
 async function copiar(it) {
   const m = S.marcha;
-  paso('Copiando');
+  paso('Copiando', it);
   const archivo = await it.handle.getFile();
   if (archivo.size !== it.tam) { const d = archivo.size - it.tam; m.total += d; m.porCopiar += d; m.porComprobar += d; m.porTipo[it.tipo] += d; it.tam = archivo.size; }
   it.visto = archivo.lastModified;
   const partes = [it.fuente.enTarjeta, ...it.ruta.map(nombreSeguro)];
-  const dir = await carpeta(partes), clave = [S.destino.nombre, ...partes].join('/');
-  const {nombre, estado} = await hueco(dir, it, archivo, clave);
-  it.dir = dir; it.nombreCopia = nombre; it.hCopia = null; it.nueva = estado === 'libre'; it.repetido = estado === 'igual';
-  if (estado !== 'igual') {
-    enCurso.poner(`${clave}/${nombre}`);
-    it.hCopia = await dir.getFileHandle(nombre, {create: true});
-    it.nombreCopia = it.hCopia.name || nombre;
+  const c = await carpeta(partes), clave = [S.destino.nombre, ...partes].join('/');
+  const {nombre, k, estado, h, soltar} = await hueco(c, it, archivo, clave);
+  it.c = c; it.k = k; it.dir = c.dir; it.nombreCopia = nombre; it.hCopia = h; it.nueva = estado === 'libre'; it.repetido = estado === 'igual';
+  if (it.repetido) it.hCopia = await c.dir.getFileHandle(nombre);
+  else {
+    const marca = `${clave}/${nombre}`; enCurso.poner(marca);
     try {
-      paso('Copiando');
-      await escribir(it.hCopia, archivo, sumar);
-      if ((await abrirCopia(it)).size !== archivo.size) throw new Falla('distinta');
-      if (it.nombreCopia === nombre) it.hCopia = null;
-    } catch (e) { if (it.nueva) await tirarCopia(it); throw e; }
-    enCurso.poner('');
+      it.nombreCopia = h.name || nombre;
+      paso('Copiando', it);
+      await escribir(it, archivo, n => sumar(it, n));
+      if ((await abrirCopia(it)).f.size !== archivo.size) throw new Falla('distinta');
+      if (it.nombreCopia !== nombre) c.nombres.set(llave(it.nombreCopia), 'propio');
+    } catch (e) { const limpio = it.nueva && await tirarCopia(it); if (limpio) enCurso.sacar(marca); soltar(!limpio); throw e; }
+    enCurso.sacar(marca); soltar(true);
   }
-  it.copia = [...partes, it.nombreCopia].join('/');
+  c.usos.set(k, (c.usos.get(k) || 0) + 1);   // cuántos archivos dependen de esta copia: los repetidos comparten una sola
+  it.copia = [...c.ruta, it.nombreCopia].join('/');
 }
 async function comprobar(it) {
-  paso('Comparando');
-  const archivo = await it.handle.getFile();
-  if (!(await iguales(archivo, await abrirCopia(it), sumar))) {
+  paso('Comparando', it);
+  const [archivo, copia] = await Promise.all([it.handle.getFile(), abrirCopia(it)]), borra = seBorra(it);
+  if (!(await (borra ? iguales(archivo, copia.f, n => sumar(it, n)) : parecidos(archivo, copia.f)))) {
     // ¿Cambió el original después de copiarlo? La fecha solo vale si el sistema la informa siempre igual
     if (archivo.size !== it.tam || (archivo.lastModified !== it.visto && (await it.handle.getFile()).lastModified === archivo.lastModified)) throw new Falla('cambio');
-    if (it.nueva) await tirarCopia(it);
+    // La copia mala se descarta, pero solo si es de este archivo y de ningún otro
+    if (it.nueva && it.c.usos.get(it.k) === 1 && copia.f.size === archivo.size) await tirarCopia(it);
     throw new Falla('distinta');
   }
-  if (!seBorra(it)) return;
-  paso('Borrando el original');
-  if (await it.handle.isSameEntry(it.hCopia || await it.dir.getFileHandle(it.nombreCopia))) throw new Falla('misma');
-  try { await it.parent.removeEntry(it.nombre); }
-  catch (e) { if (e.name !== 'NotFoundError') throw new Falla('borrar'); }
+  if (!borra) return;
+  paso('Borrando el original', it);
+  if (await it.handle.isSameEntry(copia.h)) throw new Falla('misma');
+  if (archivo.size > CHICO && (await it.handle.getFile()).size !== archivo.size) throw new Falla('cambio');   // comparar uno pesado lleva un rato: ¿sigue igual?
+  try { await borrar(it); } catch (e) { if (e.name !== 'NotFoundError') throw new Falla('borrar'); }
+}
+// Se borra justo el archivo que se comparó. Si el navegador no sabe hacerlo directo, se borra por su nombre.
+async function borrar(it) {
+  try { if (it.handle.remove) return await it.handle.remove(); } catch {}
+  await it.parent.removeEntry(it.nombre);
 }
 // Antes de empezar: escribe y lee una prueba en la tarjeta, y mira si esa prueba aparece en el origen (sería la misma carpeta).
 async function revisarTarjeta(fuentes) {
   const marca = `mudanza-prueba-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}.txt`;
   for (const f of fuentes) {
-    const sub = await carpeta([f.enTarjeta]);
+    const sub = (await carpeta([f.enTarjeta])).dir;
     const h = await sub.getFileHandle(marca, {create: true});
     try {
       const w = await h.createWritable(); await w.write(marca); await w.close();
@@ -594,7 +738,7 @@ function confirmar() {
   if (S.modo === 'copiar') return empezar();
   const w = lista.filter(i => !i.fuente.suelta && deWhats(i)).length;
   $('confTitulo').textContent = `¿Mover ${archivos(lista.length)}?`;
-  $('confTexto').textContent = `Pasan ${peso(lista.reduce((s, i) => s + i.tam, 0))} a «${S.destino.nombre}». Primero se copia todo. Cada original se borra recién cuando su copia se comparó y salió idéntica.`;
+  $('confTexto').textContent = `Pasan ${peso(lista.reduce((s, i) => s + i.tam, 0))} a «${S.destino.nombre}». Primero se copia todo. Cada original se borra recién cuando su copia se comparó y salió idéntica.${ANDROID ? ' Revise que esa carpeta esté en la tarjeta o en un pendrive, no en Drive ni en el celular.' : ''}`;
   $('confWhats').hidden = !w;
   $('confWhatsTitulo').textContent = w === 1 ? 'Dejar también en el celular el de WhatsApp' : `Dejar también en el celular los ${num(w)} de WhatsApp`;
   $('confirmar').showModal();
@@ -605,23 +749,35 @@ function confirmado() {
   empezar();
 }
 const elegidos = () => S.fuentes.filter(f => f.estado === 'lista').flatMap(f => f.items).filter(i => i.estado !== 'listo' && S.tipos[i.tipo]);
-const sumar = n => { S.marcha.parcial += n; pintar(); };
-const paso = t => { S.marcha.paso = t; pintar(); };
+const sumar = (it, n) => { const m = S.marcha; it.av += n; m.parcial += n; m.parTipo[it.tipo] += n; pintar(); };
+const cerrar = it => { const m = S.marcha; m.parcial -= it.av; m.parTipo[it.tipo] -= it.av; it.av = 0; };
+const paso = (t, it) => { const m = S.marcha; if (it && (it !== m.actual || m.cancelar)) return; m.paso = t; pintar(); };   // con varios a la vez, se muestra el último que empezó
 let candado = null;
 async function despierto(si) {
   try { if (si) candado = await navigator.wakeLock?.request('screen'); else { await candado?.release(); candado = null; } } catch {}
 }
 
+// Una sola mudanza a la vez, aunque la app esté abierta en dos ventanas
+let soltarTurno = null;
+const tomarTurno = () => new Promise(ok => {
+  try { navigator.locks.request('mudanza', {ifAvailable: true}, c => { ok(!!c); return c && new Promise(r => { soltarTurno = r; }); }).catch(() => ok(true)); }
+  catch { ok(true); }
+});
 async function empezar(soloEstos) {
   if (S.fase === 'moviendo' || S.ocupado) return;
+  S.ocupado = true; const turno = S.demo || await tomarTurno(); S.ocupado = false;
+  if (!turno) return decir('Mudanza ya está pasando archivos en otra ventana. Espere a que termine, o ciérrela.');
+  try { await enCurso.listo; await mudar(soloEstos); } finally { soltarTurno?.(); soltarTurno = null; }
+}
+async function mudar(soloEstos) {
   const lista = (soloEstos || elegidos()).slice().sort((a, b) => a.tam - b.tam);   // primero los chicos: van liberando lugar
   if (!lista.length || !S.destino) return;
   decir('');
   const fuentes = [...new Set(lista.map(i => i.fuente))];
-  const m = {lista, cuantos: lista.length, total: lista.reduce((s, i) => s + i.tam, 0), porTipo: ceros(), copiados: ceros(), quitados: ceros(), base: 0, parcial: 0, etapa: 'copiar', nCopiados: 0, nComprobados: 0, malas: 0,
-    carpetas: new Map(), actual: null, paso: '', cancelar: false, pausa: null, corte: '', ritmo: {copiar: {ms: 0, carga: 0}, comprobar: {ms: 0, carga: 0}},
+  const m = {lista, cuantos: lista.length, total: lista.reduce((s, i) => s + i.tam, 0), porTipo: ceros(), copiados: ceros(), quitados: ceros(), base: 0, parcial: 0, parTipo: ceros(), etapa: 'copiar', nCopiados: 0, nComprobados: 0, malas: 0, velCierre: 4e4, rapida: false, vivos: 0, deAUno: false, frenar: false,
+    carpetas: new Map(), actual: null, paso: '', cancelar: false, pausa: null, corte: '', ritmo: {copiar: {ms: 0, carga: 0}, comprobar: {ms: 0, carga: 0}}, desde: 0,
     r: {movidos: 0, copiados: 0, repetidos: 0, sueltos: 0, whats: 0, liberado: 0, guardado: 0, fallas: []}, inicio: new Date(), modo: S.modo};
-  for (const i of lista) { m.porTipo[i.tipo] += i.tam; i.estado = 'espera'; i.motivo = ''; }
+  for (const i of lista) { m.porTipo[i.tipo] += i.tam; i.estado = 'espera'; i.motivo = ''; i.av = 0; }
   m.porCopiar = m.porComprobar = m.total + m.cuantos * FIJO;
   if (!S.demo) {
     S.ocupado = true;
@@ -638,53 +794,61 @@ async function empezar(soloEstos) {
   }
   S.marcha = m; S.fase = 'moviendo';
   pintar(); scrollTo({top: 0}); despierto(true);
-  const uno = async (it, hacer) => {                  // hace un paso con un archivo y mide cuánto tarda, sin contar las pausas
-    await compuerta(); m.actual = it; m.parcial = 0; m.desde = performance.now();
-    await hacer(it);
-    const x = m.ritmo[m.etapa]; x.ms += performance.now() - m.desde; x.carga += carga(it);
-  };
+  const etapa = e => { const t = performance.now(), x = m.ritmo[m.etapa]; if (m.desde) x.ms += t - m.desde; m.desde = e ? t : 0; if (e) m.etapa = e; };   // reloj de cada etapa
   const fallar = (it, e) => { it.estado = e.codigo === 'misma' ? 'listo' : 'error'; it.motivo = motivo(e, it); m.r.fallas.push(it); };
+  // Los chicos van de a varios juntos, porque casi todo su tiempo es esperar al sistema. Los pesados también, si la tarjeta es rápida;
+  // con una lenta van de a uno, porque ahí varios a la vez la marean y tarda más.
+  const turnos = async (cola, juntos, hacer) => {
+    const vivos = new Set(); let vuelo = 0;
+    for (const it of cola) {
+      while (vivos.size && (vivos.size >= juntos(it) || vuelo + it.tam > EN_VUELO)) await Promise.race(vivos);
+      if (m.frenar || m.cancelar || m.corte) break;
+      const tam = it.tam; m.actual = it; vuelo += tam; m.vivos++;
+      const t = hacer(it).catch(e => { if (it.estado !== 'error') fallar(it, e); }).finally(() => { vivos.delete(t); vuelo -= tam; m.vivos--; }); vivos.add(t);
+    }
+    await Promise.all(vivos);
+  };
+  const pesados = (navigator.hardwareConcurrency || 4) >= 6 ? 3 : 2;
   let cola = lista;
   while (cola.length) {
-    m.etapa = 'copiar';
-    const copias = []; let resto = [], liberados = 0;
-    for (let n = 0; n < cola.length; n++) {
-      const it = cola[n];
-      try { await uno(it, S.demo ? demoPaso : copiar); it.estado = 'copiado'; copias.push(it); m.copiados[it.tipo] += it.tam; m.nCopiados++; m.base += carga(it) * .6; }
-      catch (e) {
-        if (e === CANCELADO) break;
-        if (e.name === 'QuotaExceededError' && it.tam < GIGA4) { resto = cola.slice(n); break; }
-        fallar(it, e); m.porComprobar -= carga(it); m.base += carga(it);
-        if (!e.codigo && !(await tarjetaViva())) m.corte = 'sinTarjeta';
-      }
-      m.porCopiar -= carga(it); m.parcial = 0;
-      if (m.corte) break;
-      pintar();
-    }
-    if (m.cancelar || m.corte) break;
-    m.etapa = 'comprobar';
-    for (const it of copias) {
+    etapa('copiar');
+    const copias = []; let liberados = 0; m.frenar = false;
+    await turnos(cola, it => S.demo || m.deAUno ? 1 : it.tam <= CHICO ? 4 : m.rapida ? pesados : 1, async it => {
       try {
-        await uno(it, S.demo ? demoPaso : comprobar);
+        await compuerta(); await (S.demo ? demoPaso : copiar)(it);
+        it.estado = 'copiado'; copias.push(it); m.copiados[it.tipo] += it.tam; m.nCopiados++; m.base += carga(it) * .6; m.ritmo.copiar.carga += carga(it);
+      } catch (e) {
+        if (e === CANCELADO) return;
+        if (e.name === 'QuotaExceededError' && it.tam < GIGA4) { m.frenar = true; return; }   // queda en espera
+        if (!e.codigo && !(await tarjetaViva())) { m.corte = 'sinTarjeta'; return; }   // no es culpa del archivo: queda en espera
+        fallar(it, e); m.porComprobar -= carga(it); m.base += carga(it);
+      } finally { cerrar(it); }
+      m.porCopiar -= carga(it); pintar();
+    });
+    if (m.cancelar || m.corte) break;
+    const resto = cola.filter(it => it.estado === 'espera');
+    etapa('comprobar'); m.frenar = false;
+    await turnos(copias, it => S.demo || it.tam > CHICO ? 1 : 4, async it => {
+      try {
+        await compuerta(); await (S.demo ? demoPaso : comprobar)(it);
         const borrado = seBorra(it), r = m.r;
         it.estado = 'listo'; it.como = it.repetido ? 'repetido' : borrado ? 'movido' : 'copiado';
         r[it.como === 'repetido' ? 'repetidos' : it.como === 'movido' ? 'movidos' : 'copiados']++; r.guardado += it.tam; m.nComprobados++;
         if (borrado) { r.liberado += it.tam; m.quitados[it.tipo] += it.tam; liberados++; } else if (m.modo === 'mover') r[it.fuente.suelta ? 'sueltos' : 'whats']++;
-        it.handle = it.parent = it.dir = it.hCopia = null;   // ya no hacen falta
+        it.handle = it.parent = it.dir = it.c = it.hCopia = null;   // ya no hacen falta
       } catch (e) {
-        if (e === CANCELADO) break;
+        if (e === CANCELADO) return;
+        if (!e.codigo && !(await tarjetaViva())) { m.corte = 'sinTarjeta'; return; }
         fallar(it, e);
         if (e.codigo === 'distinta') { m.copiados[it.tipo] -= it.tam; if (++m.malas >= 3) m.corte = 'falla'; }
-        else if (!e.codigo && !(await tarjetaViva())) m.corte = 'sinTarjeta';
-      }
-      m.porComprobar -= carga(it); m.base += carga(it) * .4; m.parcial = 0;
-      if (m.corte) break;
-      pintar();
-    }
+      } finally { cerrar(it); }
+      m.porComprobar -= carga(it); m.base += carga(it) * .4; m.ritmo.comprobar.carga += carga(it); pintar();
+    });
     if (m.cancelar || m.corte || !resto.length) break;
-    if (!liberados) { m.corte = 'lleno'; break; }
-    cola = resto;                                       // al borrar originales se hizo lugar: se sigue con el resto
+    if (!liberados) { if (m.deAUno) { m.corte = 'lleno'; break; } m.deAUno = true; }   // antes de darse por vencida, prueba de a uno: ocupa menos lugar de paso
+    cola = resto;                                         // al borrar originales se hizo lugar: se sigue con el resto
   }
+  etapa(''); hilos.cerrar();
   m.actual = null; m.sinPasar = lista.filter(i => i.estado === 'espera' || i.estado === 'copiado').length;
   m.sinComprobar = lista.filter(i => i.estado === 'copiado').length;
   despierto(false);
@@ -708,7 +872,7 @@ async function guardarRegistro(m) {
 }
 function pausar() {
   const m = S.marcha;
-  if (m.pausa) { m.desde += performance.now() - m.pausa.desde; m.pausa.seguir(); m.pausa = null; despierto(true); }
+  if (m.pausa) { if (m.desde) m.desde += performance.now() - Math.max(m.desde, m.pausa.desde); m.pausa.seguir(); m.pausa = null; despierto(true); }
   else { let seguir; const promesa = new Promise(r => seguir = r); m.pausa = {promesa, seguir, desde: performance.now()}; despierto(false); }
   pintar();
 }
@@ -721,13 +885,12 @@ function volver() {
 }
 
 /* ---------- Demostración, con archivos inventados ---------- */
-const dormir = ms => new Promise(r => setTimeout(r, ms));
 let deuda = 0;
 async function demoPaso(it) {
   const m = S.marcha, copia = m.etapa === 'copiar';
   it.repetido = false; paso(copia ? 'Copiando' : 'Comparando');
   deuda += carga(it) / (m.total + m.cuantos * FIJO) * (copia ? 7500 : 4000);
-  for (const t = Math.max(deuda, 30); deuda > 30; deuda -= 30) { await compuerta(); await dormir(30); sumar(it.tam * 30 / t * .97); }
+  for (const t = Math.max(deuda, 30); deuda > 30; deuda -= 30) { await compuerta(); await dormir(30); sumar(it, it.tam * 30 / t * .97); }
 }
 function demo() {
   const azar = (n => () => (n = n * 16807 % 2147483647) / 2147483647)(7);
@@ -760,7 +923,7 @@ for (const k of CLAVES) {
 function elemento(etiqueta, texto, clase) { const e = document.createElement(etiqueta); if (texto) e.textContent = texto; if (clase) e.className = clase; return e; }
 
 let pedido = false;
-function pintar() { if (pedido) return; pedido = true; const f = () => { pedido = false; dibujar(); }; document.hidden ? setTimeout(f, 300) : requestAnimationFrame(f); }
+function pintar() { if (pedido) return; pedido = true; const f = () => { pedido = false; dibujar(); }; document.hidden || S.fase === 'moviendo' ? setTimeout(f, 150) : requestAnimationFrame(f); }   // mientras trabaja, pocas veces por segundo: el aparato queda libre para copiar
 let firma = '', siguiente = null;
 function dibujar() {
   const {fase} = S, elegir = fase === 'elegir', m = elegir ? null : S.marcha;
@@ -788,7 +951,7 @@ function dibujar() {
   if (m) {
     total = m.total;
     for (const k of CLAVES) { b[k] = m.copiados[k]; a[k] = m.porTipo[k] - m.quitados[k]; }
-    if (m.actual && m.etapa === 'copiar') b[m.actual.tipo] += Math.min(m.parcial, m.actual.tam);
+    if (m.etapa === 'copiar') for (const k of CLAVES) b[k] += m.parTipo[k];
     if (m.actual) $('mesa').dataset.t = m.actual.tipo;
   } else { for (const i of lista) a[i.tipo] += i.tam; total = CLAVES.reduce((s, k) => s + a[k], 0); }
   apilar(A, $('pilaA'), a, total); apilar(B, $('pilaB'), b, total);
@@ -836,7 +999,7 @@ function dibujarMarcha(m) {
   const copia = m.etapa === 'copiar', todo = m.total + m.cuantos * FIJO, parte = Math.min(1, (m.base + m.parcial * (copia ? .6 : .4)) / todo), p = Math.min(99, Math.floor(parte * 100));
   $('titulo').textContent = m.cancelar ? 'Cancelando' : m.pausa ? `En pausa, ${p} %` : `${copia ? 'Copiando' : 'Comprobando'}, ${p} %`;
   // Cuánto falta: lo que queda de cada etapa, a la velocidad medida. Comparar suele ser bastante más rápido que copiar
-  const ahora = m.pausa ? m.pausa.desde : performance.now(), vel = e => { const x = m.ritmo[e], enEsta = e === m.etapa && m.actual, ms = x.ms + (enEsta ? ahora - m.desde : 0); return ms > 3000 ? (x.carga + (enEsta ? m.parcial : 0)) / ms : 0; };
+  const ahora = m.pausa ? m.pausa.desde : performance.now(), vel = e => { const x = m.ritmo[e], enEsta = e === m.etapa && m.desde, ms = x.ms + (enEsta ? ahora - m.desde : 0); return ms > 3000 ? (x.carga + (enEsta ? m.parcial : 0)) / ms : 0; };
   const vc = vel('copiar'), vv = vel('comprobar') || vc * 2.5, ms = (copia ? Math.max(0, m.porCopiar - m.parcial) / vc : 0) + Math.max(0, m.porComprobar - (copia ? 0 : m.parcial)) / vv;
   $('marchaTitulo').textContent = m.cancelar ? 'Un momento' : m.pausa ? 'En pausa' : isFinite(ms) ? falta(ms) : 'Calculando cuánto falta';
   $('progreso').setAttribute('aria-valuenow', p); $('progreso').firstChild.style.width = `${parte * 100}%`;
@@ -861,6 +1024,8 @@ function dibujarFin(m) {
   if (m.sinPasar) t.push(`${m.sinPasar === 1 ? 'Quedó 1 archivo' : `Quedaron ${archivos(m.sinPasar)}`} sin pasar. ${m.sinPasar === 1 ? 'Sigue' : 'Siguen'} en su lugar.`);
   if (m.sinComprobar && m.corte !== 'falla') t.push(`${m.sinComprobar === 1 ? '1 ya tiene' : `${num(m.sinComprobar)} ya tienen`} copia en la tarjeta, todavía sin comprobar. Si sigue después, no se vuelven a copiar.`);
   if (bien) t.push(`Están en la carpeta «${S.destino.nombre}».`);
+  const ms = m.ritmo.copiar.ms + m.ritmo.comprobar.ms;
+  if (bien && !S.demo) t.push(`Tardó ${tardo(ms)}${r.repetidos || m.corte || ms < 3000 ? '' : `, a ${peso(r.guardado / ms * 1000)} por segundo`}.`);
   if (r.repetidos) t.push(`${r.repetidos === 1 ? '1 ya estaba en la tarjeta y no se repitió' : `${num(r.repetidos)} ya estaban en la tarjeta y no se repitieron`}.`);
   if (r.whats) t.push(r.whats === 1 ? 'El de WhatsApp se copió y sigue también en el celular.' : `Los ${num(r.whats)} de WhatsApp se copiaron y siguen también en el celular.`);
   if (r.sueltos) t.push(r.sueltos === 1 ? 'El archivo suelto se copió; el original quedó en su lugar.' : `Los ${archivos(r.sueltos)} sueltos se copiaron; los originales quedaron en su lugar.`);
@@ -911,8 +1076,14 @@ let instalacion = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalacion = e; $('instalar').hidden = false; });
 addEventListener('appinstalled', () => { $('instalar').hidden = true; });
 $('instalar').onclick = async () => { if (!instalacion) return; instalacion.prompt(); await instalacion.userChoice; instalacion = null; $('instalar').hidden = true; };
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => {});
 dibujar();
+// Si al abrir hay una versión nueva publicada, se muestra enseguida; salvo que la persona ya haya tocado algo
+try {
+  let habia = !!navigator.serviceWorker.controller, quieta = true;
+  addEventListener('pointerdown', () => { quieta = false; }, {once: true, capture: true}); addEventListener('keydown', () => { quieta = false; }, {once: true, capture: true});
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (habia && quieta) location.reload(); habia = true; });
+} catch {}
 }
 </script>
 </body>
