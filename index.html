@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mudanza</title>
+<meta name="description" content="Pase los archivos del celular o de la PC a la tarjeta de memoria. Comprueba cada copia antes de borrar el original.">
+<meta name="theme-color" content="#ffd21f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icono-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icono-192.png">
+<!-- Letra de los títulos: Anton, licencia SIL Open Font License 1.1 -->
+<style>
+@font-face{font-family:Anton;src:url(data:font/woff;base64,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) format("woff")}
+:root{color-scheme:light;
+  --campo:#ffd21f;--tinta:#17140c;
+  --fondo:#fff;--texto:#17140c;--suave:#5c5747;--linea:#d9d3c0;--caja:#f5f1e4;
+  --boton:#17140c;--boton-texto:#fff;--acento:#1f45e0;--alerta:#b8230f;
+  --foto:#ff5436;--video:#3d66ff;--audio:#ff9bd2;--doc:#fff;--otro:#a8a296}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;
+  --campo:#f2c400;--fondo:#17140c;--texto:#f7f2e3;--suave:#bdb59d;--linea:#40392a;--caja:#252015;
+  --boton:#f2c400;--boton-texto:#17140c;--acento:#9db1ff;--alerta:#ff9280}}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;overflow-x:hidden}
+h1,h2,.cifra{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:26px}
+p{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+.negro{min-height:52px;padding:10px 14px;border-radius:12px;background:var(--tinta);color:#fff;font-weight:650;line-height:1.2}
+.negro:active{transform:translateY(1px)}
+.claro{min-height:48px;padding:10px 16px;border-radius:12px;border:2px solid currentColor;font-weight:650;line-height:1.2}
+.texto{min-height:44px;font-weight:650;text-decoration:underline;text-underline-offset:4px;text-align:left}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Campo amarillo: título, celular y tarjeta */
+.campo{background:var(--campo);color:var(--tinta);padding:max(12px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 22px max(20px,env(safe-area-inset-left))}
+.campo :focus-visible{outline-color:var(--tinta)}
+.dentro{max-width:560px;margin-inline:auto}
+.tope{display:flex;align-items:center;justify-content:space-between;min-height:44px;gap:12px}
+.marca{display:flex;align-items:center;gap:8px;font-weight:700}
+.marca svg{height:24px;width:auto}
+#instalar{min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid var(--tinta);font-weight:650}
+h1{font-size:clamp(38px,12vw,56px);margin:6px 0 16px}
+.mesa{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);align-items:end;position:relative}
+.aparato,.tarjeta{position:relative;display:block;margin-inline:auto;color:#fff}
+.aparato{width:126px;height:228px;border-radius:22px;background:var(--tinta)}
+.pantalla{position:absolute;inset:9px 8px;border-radius:14px;background:#332d1f;overflow:hidden}
+.aparato::before{content:"";position:absolute;z-index:2;top:15px;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--tinta)}
+.aparato::after{content:"";position:absolute;right:-4px;top:58px;width:4px;height:34px;border-radius:0 3px 3px 0;background:var(--tinta)}
+.pc .aparato{width:min(100%,168px);height:130px;border-radius:12px 12px 4px 4px;margin-bottom:16px}
+.pc .aparato::before{top:4px;width:4px;height:4px;margin-left:-2px;background:#6b6350}
+.pc .aparato::after{right:-12px;left:-12px;top:auto;bottom:-14px;width:auto;height:14px;border-radius:2px 2px 12px 12px}
+.pc .pantalla{border-radius:6px}
+.tarjeta{width:min(100%,154px);aspect-ratio:110/150}
+.tarjeta svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tarjeta .pila{position:absolute;left:8.5%;right:18%;top:33%;bottom:6%;border-radius:6px;overflow:hidden;background:#332d1f}
+.pila{position:absolute;inset:0;display:flex;flex-direction:column-reverse}
+.bulto{display:flex;flex-direction:column;justify-content:center;flex:0 1 auto;height:0;overflow:hidden;padding:0 8px;background:var(--c);color:var(--t,#17140c);text-align:left;font-size:13px;line-height:1.2;transition:height .35s;box-shadow:inset 0 1.5px 0 rgba(0,0,0,.28)}
+.bulto b,.bulto i{font-style:normal;white-space:nowrap}
+.bulto[data-chica] b,.bulto[data-chica] i{display:none}
+.vacio{position:absolute;inset:8px;display:flex;align-items:center;justify-content:center;text-align:center;border:2px dashed #a89f84;border-radius:8px;font-size:14px;line-height:1.25;font-weight:600;color:#fff;padding:6px}
+.camino{align-self:center;height:72px;position:relative}
+.camino svg{position:absolute;left:50%;top:50%;width:44px;height:36px;margin:-18px 0 0 -22px}
+.vuelo{display:none;position:absolute;z-index:3;left:-34px;top:30px;width:26px;height:26px;border-radius:4px;background:var(--c,#fff);box-shadow:inset 0 0 0 2px rgba(0,0,0,.35);offset-path:path("M 0 10 Q 62 -74 124 14");offset-rotate:0deg}
+body[data-vuela] .vuelo{display:block;animation:vuelo 1.25s linear infinite}
+@keyframes vuelo{0%{offset-distance:0%;opacity:0}12%{opacity:1}88%{opacity:1}100%{offset-distance:100%;opacity:0}}
+.par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.nombres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:10px;font-size:15px;font-weight:600;text-align:center;line-height:1.3}
+.nombres p{overflow-wrap:anywhere}
+.pista{margin-top:14px;font-size:16px}
+.tira{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 14px;background:var(--tinta);color:#fff;border-radius:12px;padding:6px 14px;margin-bottom:12px;font-weight:600}
+.tira button{min-height:44px;text-decoration:underline;text-underline-offset:4px}
+
+/* Panel de abajo */
+.panel{padding:22px max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+.panel>.dentro>*{margin-bottom:26px}
+.nota{display:flex;gap:12px;align-items:flex-start;background:var(--caja);border-radius:12px;padding:14px 16px}
+.nota p{flex:1}
+.nota button{flex:none;min-width:44px;min-height:44px;margin:-10px -12px -10px 0;font-size:24px;line-height:1}
+.grande{display:grid;gap:12px;background:var(--caja);border-radius:14px;padding:18px}
+.filas{list-style:none;margin:10px 0 0;padding:0;border-top:2px solid var(--texto)}
+.filas li{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--linea);min-height:60px}
+.filas .que{flex:1;padding:8px 0;overflow-wrap:anywhere;line-height:1.3}
+.filas .que b{display:block;font-weight:650}
+.filas .que span{color:var(--suave);font-size:15px}
+.quitar{flex:none;width:44px;height:44px;border-radius:50%;font-size:24px;line-height:1}
+.tipo{display:flex;align-items:center;gap:12px;flex:1;min-height:56px;cursor:pointer}
+.tipo input{appearance:none;-webkit-appearance:none;flex:none;width:30px;height:30px;margin:0;border-radius:7px;border:2px solid var(--texto);background:var(--c);display:grid;place-items:center;cursor:pointer}
+.tipo input:not(:checked){background:transparent}
+.tipo input:checked::after{content:"";width:8px;height:14px;margin-top:-3px;border:solid var(--t,#17140c);border-width:0 3.5px 3.5px 0;transform:rotate(45deg)}
+.tipo .nom{flex:1;font-weight:650}
+.tipo .can{color:var(--suave);font-size:15px;text-align:right}
+.tipo .can b{display:block;color:var(--texto);font-size:17px;font-weight:650}
+[data-t=foto]{--c:var(--foto)}[data-t=video]{--c:var(--video);--t:#fff}[data-t=audio]{--c:var(--audio)}[data-t=doc]{--c:var(--doc)}[data-t=otro]{--c:var(--otro)}
+fieldset{border:0;margin:0;padding:0}
+legend{padding:0}
+.modos{display:grid;gap:10px;margin-top:12px}
+.modo{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border:2px solid var(--linea);border-radius:12px;cursor:pointer}
+.modo:has(:checked){border-color:var(--texto);background:var(--caja)}
+.modo input{flex:none;width:24px;height:24px;margin:1px 0 0;accent-color:var(--texto)}
+.modo b{display:block;font-size:18px}
+.modo span span{color:var(--suave)}
+dialog{width:min(460px,calc(100vw - 32px));border:0;border-radius:18px;padding:24px;background:var(--fondo);color:var(--texto);box-shadow:0 18px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(23,20,12,.62)}
+dialog p{margin:10px 0 16px}
+.principal{min-height:52px;padding:10px 22px;border-radius:12px;background:var(--boton);color:var(--boton-texto);font-weight:700}
+.barra{height:14px;border-radius:7px;background:var(--linea);overflow:hidden;margin-top:12px}
+.barra div{height:100%;width:0;background:var(--texto);transition:width .25s}
+.ahora{margin-top:12px;min-height:54px;overflow-wrap:anywhere;line-height:1.35}
+.ahora span{color:var(--suave);display:block;font-size:15px}
+.botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.cifras{display:flex;flex-wrap:wrap;gap:8px 34px;margin-bottom:12px}
+.cifra{font-size:44px}
+.cifras span{display:block;color:var(--suave)}
+.fallas{list-style:none;margin:12px 0 0;padding:0}
+.fallas li{border-top:1px solid var(--linea);padding:12px 0}
+.fallas small{display:block;font-size:15px;color:var(--suave);overflow-wrap:anywhere;line-height:1.4}
+details{border-top:1px solid var(--linea)}
+details:last-of-type{border-bottom:1px solid var(--linea)}
+summary{min-height:56px;padding:14px 34px 14px 0;font-weight:650;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:22px;width:10px;height:10px;border:solid;border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(5px) rotate(225deg)}
+details ol,details ul{margin:0 0 12px;padding-left:24px}
+details li{margin-bottom:6px}
+details p{margin-bottom:14px}
+.pie{color:var(--suave);font-size:15px;padding-bottom:26px}
+#barra{position:sticky;bottom:0;z-index:5;margin:0 -20px!important;padding:12px 20px max(14px,env(safe-area-inset-bottom));background:var(--fondo);border-top:1px solid var(--linea)}
+#cta{width:100%;min-height:60px;border-radius:14px;background:var(--boton);color:var(--boton-texto);font-size:19px;font-weight:700;line-height:1.2;padding:8px 14px}
+#cta small{display:block;font-size:15px;font-weight:500}
+#cta:disabled{background:var(--linea);color:var(--suave)}
+body:not([data-fase=elegir]) .par,body:not([data-fase=elegir]) .pista{display:none}
+body[data-fase=moviendo] .aparato,body[data-fase=moviendo] .tarjeta{pointer-events:none}
+body[data-fase=moviendo] h1{font-size:clamp(32px,10.4vw,56px);white-space:nowrap}
+
+/* PC: dos columnas */
+@media(min-width:900px){
+  main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}
+  .campo{padding:28px 48px 40px}
+  .campo>.dentro{position:sticky;top:28px}
+  .panel{padding:40px 48px 0}
+  .panel>.dentro{min-height:calc(100vh - 40px);display:flex;flex-direction:column}
+  #barra{margin-top:auto!important}
+  h1{font-size:64px;margin:24px 0 34px}
+  body[data-fase=moviendo] h1{font-size:clamp(36px,4.6vw,64px)}
+  .mesa{grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr)}
+  .pc .aparato{width:100%;max-width:250px;height:188px;margin-bottom:20px}
+  .tarjeta{width:min(100%,190px)}
+  .vuelo{left:-52px;offset-path:path("M 0 10 Q 92 -104 184 14")}
+  .bulto{font-size:15px}
+}
+@media(min-width:1500px) and (min-height:860px){.dentro{max-width:680px}h1{font-size:84px}.pc .aparato{max-width:310px;height:232px}.tarjeta{width:min(100%,236px)}}
+</style>
+</head>
+<body data-fase="elegir">
+<main>
+<section class="campo" aria-labelledby="titulo"><div class="dentro">
+  <div class="tope">
+    <span class="marca"><svg viewBox="0 0 110 150" aria-hidden="true"><path d="M12 0H84q10 0 10 10V54l16 16v14l-7 7v10l7 7v30q0 12-12 12H12Q0 150 0 138V12Q0 0 12 0Z"/><path d="M14 12h8v26h-8zM30 12h8v26h-8zM46 12h8v26h-8zM62 12h8v26h-8z" fill="#ffd21f"/></svg>Mudanza</span>
+    <button id="instalar" hidden>Instalar</button>
+  </div>
+  <div class="tira" id="tiraDemo" hidden><span>Esto es una demostración</span><button id="salirDemo">Salir</button></div>
+  <h1 id="titulo">Pase todo a la tarjeta</h1>
+  <div class="mesa" id="mesa">
+    <button class="aparato" id="tocaOrigen" aria-label="Agregar una carpeta">
+      <span class="pantalla"><span class="pila" id="pilaA"></span><span class="vacio" id="vacioA">Agregue carpetas</span></span>
+    </button>
+    <div class="camino" aria-hidden="true"><svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="7"><path d="M0 18h36M22 3l16 15-16 15"/></svg><span class="vuelo"></span></div>
+    <button class="tarjeta" id="tocaDestino" aria-label="Elegir la tarjeta">
+      <svg viewBox="0 0 110 150" aria-hidden="true"><path d="M12 0H84q10 0 10 10V54l16 16v14l-7 7v10l7 7v30q0 12-12 12H12Q0 150 0 138V12Q0 0 12 0Z" fill="#17140c"/><g fill="#e8b84a"><rect x="9" y="8" width="7.5" height="30" rx="2"/><rect x="19.2" y="8" width="7.5" height="30" rx="2"/><rect x="29.4" y="8" width="7.5" height="30" rx="2"/><rect x="39.6" y="8" width="7.5" height="30" rx="2"/><rect x="49.8" y="8" width="7.5" height="30" rx="2"/><rect x="60" y="8" width="7.5" height="30" rx="2"/><rect x="70.2" y="8" width="7.5" height="30" rx="2"/><rect x="80.4" y="8" width="7.5" height="30" rx="2"/></g></svg>
+      <span class="pila" id="pilaB"></span><span class="vacio" id="vacioB" style="inset:37% 22% 9.5% 12.5%">Elija la tarjeta</span>
+    </button>
+  </div>
+  <div class="nombres" id="nombres"><p id="nombreA"></p><p id="nombreB"></p></div>
+  <div class="par">
+    <button class="negro" id="btnOrigen">Agregar carpeta</button>
+    <button class="negro" id="btnDestino">Elegir tarjeta</button>
+  </div>
+  <p class="pista" id="pista"></p>
+</div></section>
+
+<section class="panel"><div class="dentro">
+  <div class="nota" id="mensaje" role="status" hidden><p id="mensajeTexto"></p><button id="cerrarMensaje" aria-label="Cerrar aviso">×</button></div>
+
+  <div class="grande" id="noPuede" hidden>
+    <h2 id="noPuedeTitulo"></h2>
+    <p id="noPuedeTexto"></p>
+    <div><button class="claro" id="btnDemo">Ver demostración</button></div>
+  </div>
+
+  <div class="grande" id="ultima" hidden>
+    <h2 id="ultimaTitulo">Igual que la última vez</h2>
+    <p id="ultimaTexto"></p>
+    <div><button class="claro" id="btnUltima">Usar las mismas carpetas</button></div>
+  </div>
+
+  <div id="verElegir">
+    <div id="bloqueFuentes" hidden>
+      <h2>Lo que se va a pasar</h2>
+      <ul class="filas" id="fuentes"></ul>
+      <ul class="filas" id="tipos" style="margin-top:22px" aria-label="Tipos de archivo"></ul>
+    </div>
+    <p id="masArchivos" style="margin-top:6px"><button class="texto" id="btnSueltos">Agregar archivos sueltos</button><br><span id="sueltosTexto" style="color:var(--suave);font-size:15px"></span></p>
+  </div>
+
+  <fieldset id="bloqueModo" hidden>
+    <legend><h2>Qué hacer con los originales</h2></legend>
+    <div class="modos">
+      <label class="modo"><input type="radio" name="modo" id="modoMover" value="mover" checked><span><b>Mover</b><span>Libera espacio. Primero copia todo, después compara cada copia con su original y recién ahí lo borra.</span></span></label>
+      <label class="modo"><input type="radio" name="modo" id="modoCopiar" value="copiar"><span><b>Copiar</b><span>Deja los originales donde están.</span></span></label>
+    </div>
+  </fieldset>
+
+  <div id="verMarcha" hidden>
+    <h2 id="marchaTitulo"></h2>
+    <div class="barra" id="progreso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Avance"><div></div></div>
+    <p class="ahora"><b id="marchaCuenta"></b><span id="marchaArchivo"></span></p>
+    <div class="botones"><button class="claro" id="btnPausa">Pausar</button><button class="claro" id="btnCancelar">Cancelar</button></div>
+    <p id="marchaNota" style="margin-top:18px"></p>
+  </div>
+
+  <div id="verFin" hidden>
+    <div class="cifras" id="finCifras"></div>
+    <div id="finTexto" style="display:grid;gap:10px"></div>
+    <ul class="fallas" id="finFallas"></ul>
+    <div class="botones"><button class="negro" id="btnReintentar" hidden></button><button class="claro" id="btnOtra">Pasar otras carpetas</button></div>
+  </div>
+
+  <div id="ayuda">
+    <h2 style="margin-bottom:12px">Ayuda</h2>
+    <details open><summary>Cómo elegir las carpetas</summary>
+      <div data-si="android"><ol><li>Toque <b>Agregar carpeta</b>. Se abre el selector de Android.</li><li>Toque <b>☰</b> y elija el nombre de su celular.</li><li>Entre a <b>DCIM</b>, donde están las fotos y los videos de la cámara.</li><li>Toque <b>Usar esta carpeta</b> y después <b>Permitir</b>.</li><li>Repita con Pictures, Movies, Music y Documents.</li></ol><p>Android no deja elegir la memoria entera ni toda la carpeta Descargas. Para Descargas use <b>Agregar archivos sueltos</b>.</p></div>
+      <div data-si="pc"><p>Agregue todas las que quiera, una por una. Chrome y Edge no dejan elegir enteras Documentos, Descargas ni Escritorio: agregue las carpetas que tienen adentro, o use <b>Agregar archivos sueltos</b>.</p><p>Un celular conectado por cable no aparece como carpeta en el navegador. Abra Mudanza en el celular, o ponga la tarjeta en la PC.</p></div>
+    </details>
+    <details><summary>Cómo elegir la tarjeta</summary>
+      <div data-si="android"><ol><li>Toque <b>Elegir tarjeta</b> y después <b>☰</b>.</li><li>Elija el nombre de la tarjeta SD, no el del celular.</li><li>Cree una carpeta, por ejemplo <b>Respaldo</b>, y entre en ella.</li><li>Toque <b>Usar esta carpeta</b> y después <b>Permitir</b>.</li></ol></div>
+      <div data-si="pc"><p>Ponga la tarjeta en la PC, con un lector si hace falta. Use <b>Elegir tarjeta</b> y búsquela como una unidad más. También sirve un pendrive o un disco externo.</p></div>
+    </details>
+    <details><summary>Si se corta a la mitad</summary><p>Los originales que faltaban siguen en su lugar, porque cada uno se borra recién cuando su copia se volvió a leer y salió idéntica. Elija las mismas carpetas y la app sigue con lo que falta. Si la tarjeta se llena, la app se detiene y le avisa.</p></details>
+    <details><summary>Qué cambia en las copias</summary><p>Quedan con la fecha de hoy. Las fotos de la cámara guardan su fecha adentro, pero las de WhatsApp pueden aparecer como nuevas en la galería. La fecha original queda anotada en el registro que se guarda en la tarjeta.</p></details>
+    <details><summary>Qué no se pasa</summary><p>Las aplicaciones, los archivos ocultos y lo que está en la papelera. Las tarjetas en formato FAT32 tampoco aceptan archivos de más de 4 GB.</p></details>
+    <p class="pie" style="margin-top:16px">Todo pasa dentro de su aparato: Mudanza no sube nada a internet. Una tarjeta puede fallar, así que guarde otra copia de lo más importante.</p>
+  </div>
+
+  <div id="barra" hidden><button id="cta"></button></div>
+</div></section>
+</main>
+
+<dialog id="confirmar" aria-labelledby="confTitulo">
+  <h2 id="confTitulo"></h2>
+  <p id="confTexto"></p>
+  <label class="modo" id="confWhats"><input type="checkbox" id="dejarWhats" checked><span><b id="confWhatsTitulo"></b><span>Si se mueven, dejan de verse en los chats.</span></span></label>
+  <div class="botones"><button class="principal" id="confSi">Mover</button><button class="claro" id="confNo">Volver</button></div>
+</dialog>
+
+<script>
+{
+'use strict';
+const $ = id => document.getElementById(id);
+const ua = navigator.userAgent;
+const ANDROID = /Android/i.test(ua);
+const IOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const EMBEBIDA = window.self !== window.top;
+const PUEDE = !EMBEBIDA && 'showDirectoryPicker' in window;
+const TROZO = 4 << 20;          // se copia y se compara de a 4 MB
+const FIJO = 2e5;               // peso extra por archivo, para que el avance no engañe con muchos chicos
+const GIGA4 = 2 ** 32 - 1;      // tope por archivo en tarjetas FAT32
+const carga = it => it.tam + FIJO;
+const TIPOS = {
+  foto:  {n: 'Fotos',           c: 'Fotos',  ext: 'jpg jpeg jfif png gif webp heic heif avif bmp tif tiff dng raw cr2 cr3 nef arw orf rw2 svg'},
+  video: {n: 'Videos',          c: 'Videos', ext: 'mp4 m4v mov mkv avi 3gp 3g2 webm mpg mpeg mts m2ts wmv flv ogv'},
+  audio: {n: 'Música y audios', c: 'Audio',  ext: 'mp3 m4a aac ogg oga opus wav flac amr wma mid midi 3ga'},
+  doc:   {n: 'Documentos',      c: 'Docs',   ext: 'pdf doc docx xls xlsx xlsm ppt pptx txt csv rtf odt ods odp epub mobi html htm xml json md vcf ics'},
+  otro:  {n: 'Otros',           c: 'Otros',  ext: ''},
+};
+const CLAVES = Object.keys(TIPOS);
+const POR_EXT = new Map(CLAVES.flatMap(k => TIPOS[k].ext.split(' ').filter(Boolean).map(e => [e, k])));
+const tipoDe = n => { const p = n.lastIndexOf('.'); return (p > 0 && POR_EXT.get(n.slice(p + 1).toLowerCase())) || 'otro'; };
+const ceros = () => Object.fromEntries(CLAVES.map(k => [k, 0]));
+
+const S = {fase: 'elegir', modo: 'mover', fuentes: [], destino: null, tipos: Object.fromEntries(CLAVES.map(k => [k, true])), ocupado: false, demo: false, marcha: null, ultima: null};
+
+/* ---------- Textos ---------- */
+const nf = new Intl.NumberFormat('es-AR'), nf1 = new Intl.NumberFormat('es-AR', {maximumFractionDigits: 1});
+const num = n => nf.format(n);
+const archivos = n => `${num(n)} archivo${n === 1 ? '' : 's'}`;
+function peso(b) {
+  if (b < 1000) return `${num(Math.round(b))} bytes`;
+  const u = ['KB', 'MB', 'GB', 'TB']; let i = -1;
+  do { b /= 1000; i++; } while (b >= 999.5 && i < 3);
+  return `${b < 100 ? nf1.format(b) : num(Math.round(b))} ${u[i]}`;
+}
+function falta(ms) {
+  const min = Math.round(ms / 60000);
+  if (min < 1) return 'Falta menos de un minuto';
+  if (min === 1) return 'Falta un minuto';
+  if (min < 90) return `Faltan unos ${min} minutos`;
+  return `Faltan unas ${nf1.format(min / 60)} horas`;
+}
+const TAB = String.fromCharCode(9), SALTO = String.fromCharCode(13, 10), BARRA = String.fromCharCode(92), PROHIBIDOS = '*/:<>?|' + String.fromCharCode(34) + BARRA;
+const dos = n => String(n).padStart(2, '0');
+const fechaHora = d => `${dos(d.getDate())}/${dos(d.getMonth() + 1)}/${d.getFullYear()} ${dos(d.getHours())}:${dos(d.getMinutes())}`;
+const nombreDe = dir => dir.name.split(BARRA).join('').replace(/[/:]+$/, '').trim();
+const nombrar = dir => nombreDe(dir) || 'la tarjeta';
+// Caracteres que las tarjetas FAT y exFAT no aceptan en un nombre
+const nombreSeguro = n => [...n].map(c => c < ' ' || c === String.fromCharCode(127) || PROHIBIDOS.includes(c) ? '_' : c).join('').replace(/[. ]+$/, m => '_'.repeat(m.length)) || '_';
+const numerado = (n, i) => { const p = n.lastIndexOf('.'); return p > 0 ? `${n.slice(0, p)} (${i})${n.slice(p)}` : `${n} (${i})`; };
+
+function decir(t) { $('mensajeTexto').textContent = t; $('mensaje').hidden = !t; if (!t) return; const y = $('mensaje').getBoundingClientRect().top; if (y < 0 || y > innerHeight - 120) $('mensaje').scrollIntoView({block: 'center', behavior: 'smooth'}); }
+
+/* ---------- Memoria de la última vez (solo en este aparato) ---------- */
+const bd = {
+  abrir: () => new Promise((ok, mal) => { const r = indexedDB.open('mudanza', 1); r.onupgradeneeded = () => r.result.createObjectStore('k'); r.onsuccess = () => ok(r.result); r.onerror = () => mal(r.error); }),
+  async usar(modo, f) { try { const b = await this.abrir(); return await new Promise((ok, mal) => { const t = b.transaction('k', modo), r = f(t.objectStore('k')); t.oncomplete = () => { b.close(); ok(r.result); }; t.onerror = t.onabort = () => { b.close(); mal(t.error); }; }); } catch { return undefined; } },
+  leer(k) { return this.usar('readonly', s => s.get(k)); },
+  guardar(k, v) { return this.usar('readwrite', s => s.put(v, k)); },
+};
+// Archivo que se estaba escribiendo: si la app se cierra de golpe, la copia cortada se reconoce y se rehace
+const enCurso = {
+  poner(v) { try { v ? localStorage.setItem('enCurso', v) : localStorage.removeItem('enCurso'); } catch {} },
+  es(v) { try { return localStorage.getItem('enCurso') === v; } catch { return false; } },
+};
+function recordar() {
+  if (S.demo || !S.destino) return;
+  const dirs = S.fuentes.filter(f => !f.suelta).map(f => f.dir);
+  if (dirs.length) bd.guardar('ultima', {fuentes: dirs, destino: S.destino.dir});
+}
+
+/* ---------- Elegir carpetas ---------- */
+async function selector(abrir) {
+  if (!PUEDE || S.ocupado) return null;
+  S.ocupado = true; decir('');
+  try { return await abrir(); }
+  catch (e) {
+    if (e.name === 'AbortError') decir(ANDROID ? 'No se eligió nada. Si Android no le dejó usar esa carpeta, entre a una de adentro.' : 'No se eligió nada.');
+    else decir(e.name === 'SecurityError' ? 'Aquí el navegador no deja entrar a las carpetas. Abra Mudanza desde su dirección web, en Chrome.' : `No se pudo abrir el selector (${e.message}).`);
+    return null;
+  } finally { S.ocupado = false; }
+}
+const dentro = async (a, b) => { try { return (await a.resolve(b)) !== null; } catch { return false; } };   // ¿b es a, o está adentro de a?
+
+async function agregarCarpeta() {
+  if (S.fase !== 'elegir' || S.demo) return;
+  const dir = await selector(() => showDirectoryPicker({id: 'origen', mode: 'readwrite', startIn: 'pictures'}));
+  if (dir) { await sumarFuente(dir); recordar(); }
+}
+async function sumarFuente(dir) {
+  const nombre = nombreDe(dir) || 'Unidad';
+  for (const f of S.fuentes) if (!f.suelta && await dentro(f.dir, dir)) return decir(`«${nombre}» ya está incluida.`);
+  if (S.destino) {
+    if (await dentro(S.destino.dir, dir)) return decir(`«${nombre}» ya está en la tarjeta que eligió.`);
+    if (await dentro(dir, S.destino.dir)) return decir(`La tarjeta que eligió está adentro de «${nombre}». Elija otra carpeta.`);
+  }
+  for (const f of [...S.fuentes]) if (!f.suelta && await dentro(dir, f.dir)) quitar(f);
+  const f = {nombre, enTarjeta: nombreSeguro(nombre), dir, items: [], ocultos: 0, ilegibles: 0, estado: 'contando'};
+  S.fuentes.push(f); pintar();
+  try { await contar(f); f.estado = 'lista'; }
+  catch { f.estado = 'error'; }
+  pintar();
+}
+function quitar(f) { f.quitada = true; S.fuentes = S.fuentes.filter(x => x !== f); pintar(); }
+
+async function contar(f) {
+  const pila = [{dir: f.dir, ruta: []}];
+  let tanda = [], visto = 0;
+  const leer = async () => {
+    const t = tanda; tanda = [];
+    await Promise.all(t.map(async it => {
+      try { const a = await it.handle.getFile(); it.tam = a.size; it.fecha = a.lastModified; f.items.push(it); }
+      catch { f.ilegibles++; }
+    }));
+    if (performance.now() - visto > 150) { visto = performance.now(); pintar(); }
+  };
+  while (pila.length) {
+    const {dir, ruta} = pila.pop();
+    for await (const h of dir.values()) {
+      if (f.quitada) return;
+      if (h.name.startsWith('.') || h.name.endsWith('.crswap')) { f.ocultos++; continue; }
+      if (h.kind === 'directory') pila.push({dir: h, ruta: [...ruta, h.name]});
+      else { tanda.push({fuente: f, parent: dir, handle: h, nombre: h.name, ruta, tipo: tipoDe(h.name), tam: 0, fecha: 0, estado: 'espera'}); if (tanda.length >= 24) await leer(); }
+    }
+  }
+  await leer();
+}
+
+async function agregarSueltos() {
+  if (S.fase !== 'elegir' || S.demo) return;
+  const hs = await selector(() => showOpenFilePicker({id: 'sueltos', multiple: true, startIn: 'downloads'}));
+  if (!hs) return;
+  let f = S.fuentes.find(x => x.suelta);
+  if (!f) { f = {nombre: 'Archivos sueltos', enTarjeta: 'Archivos sueltos', suelta: true, items: [], ocultos: 0, ilegibles: 0, estado: 'contando'}; S.fuentes.push(f); }
+  for (const h of hs) {
+    let ya = false;
+    for (const it of f.items) if (it.nombre === h.name && await it.handle.isSameEntry(h)) { ya = true; break; }
+    if (ya) continue;
+    try { const a = await h.getFile(); f.items.push({fuente: f, handle: h, nombre: h.name, ruta: [], tipo: tipoDe(h.name), tam: a.size, fecha: a.lastModified, estado: 'espera'}); }
+    catch { f.ilegibles++; }
+  }
+  f.estado = 'lista'; pintar();
+}
+
+async function elegirDestino() {
+  if (S.fase !== 'elegir' || S.demo) return;
+  const dir = await selector(() => showDirectoryPicker({id: 'destino', mode: 'readwrite'}));
+  if (dir && await fijarDestino(dir)) recordar();
+}
+async function fijarDestino(dir) {
+  const nombre = nombreDe(dir) || 'Tarjeta';
+  for (const f of S.fuentes) {
+    if (f.suelta) continue;
+    if (await dentro(f.dir, dir)) { decir(`«${nombre}» está adentro de «${f.nombre}», que es una de las carpetas a pasar. Elija una carpeta de la tarjeta.`); return false; }
+    if (await dentro(dir, f.dir)) { decir(`«${f.nombre}» ya está adentro de «${nombre}». Elija una carpeta de la tarjeta.`); return false; }
+  }
+  S.destino = {dir, nombre}; pintar(); return true;
+}
+
+async function permiso(h) {
+  if ((await h.queryPermission({mode: 'readwrite'})) === 'granted') return true;
+  return (await h.requestPermission({mode: 'readwrite'})) === 'granted';
+}
+async function usarUltima() {
+  const u = S.ultima, perdidas = [], esperan = []; decir('');
+  const probar = async dir => {
+    try { if (await permiso(dir)) { for await (const _ of dir.keys()) break; return true; } perdidas.push(dir); }
+    catch (e) { (e.name === 'SecurityError' ? esperan : perdidas).push(dir); }   // SecurityError: pasó mucho tiempo desde el toque, hay que tocar otra vez
+    return false;
+  };
+  const tarjeta = u.destino && await probar(u.destino); if (tarjeta) await fijarDestino(u.destino);
+  const buenas = []; for (const d of u.fuentes) if (await probar(d)) buenas.push(d);
+  S.ultima = esperan.length ? {sigue: true, destino: esperan.includes(u.destino) ? u.destino : null, fuentes: u.fuentes.filter(d => esperan.includes(d))} : null;
+  if (S.ultima) { $('ultimaTitulo').textContent = 'Falta un permiso'; $('ultimaTexto').textContent = `Toque otra vez para dar acceso a ${esperan.map(nombrar).join(', ')}.`; $('btnUltima').textContent = 'Dar permiso'; }
+  if (perdidas.length) decir(`Vuelva a elegir: ${perdidas.map(nombrar).join(', ')}.`);
+  pintar(); for (const d of buenas) await sumarFuente(d);
+}
+
+/* ---------- Dos etapas: primero se copia todo, después se compara cada copia con su original y recién ahí se borra ----------
+   Comparar al final, y no apenas se escribe, sirve para descubrir tarjetas falsas o falladas: esas arruinan copias
+   que un momento antes se leían bien, o las devuelven bien solo porque todavía están en la memoria del aparato. */
+const CANCELADO = Symbol('cancelado');
+class Falla extends Error { constructor(c) { super(c); this.codigo = c; } }
+
+async function compuerta() {
+  const m = S.marcha;
+  if (!m.cancelar && m.pausa) await m.pausa.promesa;
+  if (m.cancelar) throw CANCELADO;
+}
+function mismosBytes(x, y) {
+  if (x.byteLength !== y.byteLength) return false;
+  const n = x.byteLength >>> 2, p = new Uint32Array(x, 0, n), q = new Uint32Array(y, 0, n);
+  for (let i = 0; i < n; i++) if (p[i] !== q[i]) return false;
+  const r = new Uint8Array(x, n * 4), s = new Uint8Array(y, n * 4);
+  for (let i = 0; i < r.length; i++) if (r[i] !== s[i]) return false;
+  return true;
+}
+async function iguales(a, b, avance) {
+  if (a.size !== b.size) return false;
+  for (let o = 0; o < a.size; o += TROZO) {
+    await compuerta();
+    const [x, y] = await Promise.all([a.slice(o, o + TROZO).arrayBuffer(), b.slice(o, o + TROZO).arrayBuffer()]);
+    if (!mismosBytes(x, y)) return false;
+    avance?.(x.byteLength);
+  }
+  return true;
+}
+async function escribir(salida, archivo, avance) {
+  const w = await salida.createWritable();
+  try {
+    for (let o = 0; o < archivo.size; o += TROZO) {
+      await compuerta();
+      const b = await archivo.slice(o, o + TROZO).arrayBuffer();
+      await w.write(b);
+      avance(b.byteLength);
+    }
+  } catch (e) { await w.abort().catch(() => {}); throw e; }
+  paso('Guardando en la tarjeta');
+  await w.close();
+}
+async function carpeta(partes) {
+  const m = S.marcha; let clave = '', dir = S.destino.dir;
+  for (const p of partes) {
+    clave += `/${p}`;
+    let c = m.carpetas.get(clave);
+    for (let n = 0; !c; n++) {
+      try { c = await dir.getDirectoryHandle(n ? `${p} (${n})` : p, {create: true}); }
+      catch (e) { if (e.name !== 'TypeMismatchError') throw e; }
+    }
+    m.carpetas.set(clave, c); dir = c;
+  }
+  return dir;
+}
+// Busca un nombre libre. Nunca pisa un archivo que ya estaba, salvo una copia vacía o cortada por la propia app.
+async function hueco(dir, it, archivo, clave) {
+  const limpio = nombreSeguro(it.nombre);
+  for (let n = 0; ; n++) {
+    const nombre = n ? numerado(limpio, n) : limpio;
+    let h;
+    try { h = await dir.getFileHandle(nombre); }
+    catch (e) {
+      if (e.name === 'TypeMismatchError') continue;
+      if (e.name === 'NotFoundError' || !(await figura(dir, nombre))) return {nombre, estado: 'libre'};
+      throw e;
+    }
+    const hay = await h.getFile();
+    if (hay.size === archivo.size) { paso('Ya hay uno con ese nombre: comparando'); if (await iguales(archivo, hay)) return {nombre, estado: 'igual'}; }
+    else if (hay.size === 0) return {nombre, estado: 'cortada'};
+    else if (hay.size < archivo.size && enCurso.es(`${clave}/${nombre}`) && await iguales(archivo.slice(0, hay.size), hay)) return {nombre, estado: 'cortada'};
+  }
+}
+async function figura(dir, nombre) { for await (const k of dir.keys()) if (k.toLowerCase() === nombre.toLowerCase()) return true; return false; }
+// La copia se vuelve a abrir por su nombre. Si el sistema le puso otro, se usa el acceso directo.
+const abrirCopia = async it => { try { return await (await it.dir.getFileHandle(it.nombreCopia)).getFile(); } catch (e) { if (it.hCopia) return it.hCopia.getFile(); throw e; } };
+const tirarCopia = it => it.dir.removeEntry(it.nombreCopia).catch(() => it.hCopia?.remove?.()).catch(() => {});
+
+async function copiar(it) {
+  const m = S.marcha;
+  paso('Copiando');
+  const archivo = await it.handle.getFile();
+  if (archivo.size !== it.tam) { const d = archivo.size - it.tam; m.total += d; m.porCopiar += d; m.porComprobar += d; m.porTipo[it.tipo] += d; it.tam = archivo.size; }
+  it.visto = archivo.lastModified;
+  const partes = [it.fuente.enTarjeta, ...it.ruta.map(nombreSeguro)];
+  const dir = await carpeta(partes), clave = [S.destino.nombre, ...partes].join('/');
+  const {nombre, estado} = await hueco(dir, it, archivo, clave);
+  it.dir = dir; it.nombreCopia = nombre; it.hCopia = null; it.nueva = estado === 'libre'; it.repetido = estado === 'igual';
+  if (estado !== 'igual') {
+    enCurso.poner(`${clave}/${nombre}`);
+    it.hCopia = await dir.getFileHandle(nombre, {create: true});
+    it.nombreCopia = it.hCopia.name || nombre;
+    try {
+      paso('Copiando');
+      await escribir(it.hCopia, archivo, sumar);
+      if ((await abrirCopia(it)).size !== archivo.size) throw new Falla('distinta');
+      if (it.nombreCopia === nombre) it.hCopia = null;
+    } catch (e) { if (it.nueva) await tirarCopia(it); throw e; }
+    enCurso.poner('');
+  }
+  it.copia = [...partes, it.nombreCopia].join('/');
+}
+async function comprobar(it) {
+  paso('Comparando');
+  const archivo = await it.handle.getFile();
+  if (!(await iguales(archivo, await abrirCopia(it), sumar))) {
+    // ¿Cambió el original después de copiarlo? La fecha solo vale si el sistema la informa siempre igual
+    if (archivo.size !== it.tam || (archivo.lastModified !== it.visto && (await it.handle.getFile()).lastModified === archivo.lastModified)) throw new Falla('cambio');
+    if (it.nueva) await tirarCopia(it);
+    throw new Falla('distinta');
+  }
+  if (!seBorra(it)) return;
+  paso('Borrando el original');
+  if (await it.handle.isSameEntry(it.hCopia || await it.dir.getFileHandle(it.nombreCopia))) throw new Falla('misma');
+  try { await it.parent.removeEntry(it.nombre); }
+  catch (e) { if (e.name !== 'NotFoundError') throw new Falla('borrar'); }
+}
+// Antes de empezar: escribe y lee una prueba en la tarjeta, y mira si esa prueba aparece en el origen (sería la misma carpeta).
+async function revisarTarjeta(fuentes) {
+  const marca = `mudanza-prueba-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}.txt`;
+  for (const f of fuentes) {
+    const sub = await carpeta([f.enTarjeta]);
+    const h = await sub.getFileHandle(marca, {create: true});
+    try {
+      const w = await h.createWritable(); await w.write(marca); await w.close();
+      if (await (await (await sub.getFileHandle(marca)).getFile()).text() !== marca) throw new Falla('tarjeta');
+      f.misma = false;
+      if (!f.suelta) try { await f.dir.getFileHandle(marca); f.misma = true; } catch {}   // lo normal es que no aparezca
+    } finally { await sub.removeEntry(marca).catch(() => {}); }
+  }
+}
+const tarjetaViva = async () => { if (S.demo) return true; try { for await (const _ of S.destino.dir.keys()) break; return true; } catch { return false; } };
+
+function motivo(e, it) {
+  if (e.codigo === 'distinta') return 'La copia no salió igual al original, así que se descartó';
+  if (e.codigo === 'cambio') return 'El original cambió mientras se copiaba; no se borró';
+  if (e.codigo === 'borrar') return 'Se copió bien, pero no se pudo borrar el original';
+  if (e.codigo === 'misma') return 'Ya estaba en la tarjeta';
+  if (it.tam >= GIGA4 && e.name !== 'NotReadableError') return 'Pesa más de 4 GB y la tarjeta no lo aceptó. Con formato exFAT sí entra';
+  if (e.name === 'QuotaExceededError') return 'No alcanzó el espacio';
+  if (e.name === 'NotReadableError') return 'No se pudo leer el original';
+  if (e.name === 'NotFoundError') return 'El original ya no estaba en su lugar';
+  if (e.name === 'NotAllowedError') return 'Faltó el permiso';
+  if (e.name === 'AbortError') return 'El navegador bloqueó la copia por seguridad';
+  if (e.name === 'TypeError') return 'El navegador no acepta ese nombre o ese tipo de archivo';
+  return `No se pudo pasar (${e.message || e.name})`;
+}
+
+/* ---------- La mudanza completa ---------- */
+const deWhats = i => /whatsapp/i.test(`${i.fuente.nombre}/${i.ruta.join('/')}`);
+const seBorra = i => (S.marcha?.modo ?? S.modo) === 'mover' && !i.queda && !i.fuente.suelta;
+function confirmar() {
+  const lista = elegidos();
+  if (S.modo === 'copiar') return empezar();
+  const w = lista.filter(i => !i.fuente.suelta && deWhats(i)).length;
+  $('confTitulo').textContent = `¿Mover ${archivos(lista.length)}?`;
+  $('confTexto').textContent = `Pasan ${peso(lista.reduce((s, i) => s + i.tam, 0))} a «${S.destino.nombre}». Primero se copia todo. Cada original se borra recién cuando su copia se comparó y salió idéntica.`;
+  $('confWhats').hidden = !w;
+  $('confWhatsTitulo').textContent = w === 1 ? 'Dejar también en el celular el de WhatsApp' : `Dejar también en el celular los ${num(w)} de WhatsApp`;
+  $('confirmar').showModal();
+}
+function confirmado() {
+  const dejar = $('dejarWhats').checked; $('confirmar').close();
+  for (const i of elegidos()) i.queda = dejar && deWhats(i);
+  empezar();
+}
+const elegidos = () => S.fuentes.filter(f => f.estado === 'lista').flatMap(f => f.items).filter(i => i.estado !== 'listo' && S.tipos[i.tipo]);
+const sumar = n => { S.marcha.parcial += n; pintar(); };
+const paso = t => { S.marcha.paso = t; pintar(); };
+let candado = null;
+async function despierto(si) {
+  try { if (si) candado = await navigator.wakeLock?.request('screen'); else { await candado?.release(); candado = null; } } catch {}
+}
+
+async function empezar(soloEstos) {
+  if (S.fase === 'moviendo' || S.ocupado) return;
+  const lista = (soloEstos || elegidos()).slice().sort((a, b) => a.tam - b.tam);   // primero los chicos: van liberando lugar
+  if (!lista.length || !S.destino) return;
+  decir('');
+  const fuentes = [...new Set(lista.map(i => i.fuente))];
+  const m = {lista, cuantos: lista.length, total: lista.reduce((s, i) => s + i.tam, 0), porTipo: ceros(), copiados: ceros(), quitados: ceros(), base: 0, parcial: 0, etapa: 'copiar', nCopiados: 0, nComprobados: 0, malas: 0,
+    carpetas: new Map(), actual: null, paso: '', cancelar: false, pausa: null, corte: '', ritmo: {copiar: {ms: 0, carga: 0}, comprobar: {ms: 0, carga: 0}},
+    r: {movidos: 0, copiados: 0, repetidos: 0, sueltos: 0, whats: 0, liberado: 0, guardado: 0, fallas: []}, inicio: new Date(), modo: S.modo};
+  for (const i of lista) { m.porTipo[i.tipo] += i.tam; i.estado = 'espera'; i.motivo = ''; }
+  m.porCopiar = m.porComprobar = m.total + m.cuantos * FIJO;
+  if (!S.demo) {
+    S.ocupado = true;
+    try {
+      for (const h of [S.destino.dir, ...fuentes.filter(f => !f.suelta).map(f => f.dir)]) if (!(await permiso(h))) return decir(`Falta el permiso para «${nombreDe(h) || 'Tarjeta'}». Vuelva a tocar el botón y elija Permitir.`);
+      S.marcha = m;
+      await revisarTarjeta(fuentes);
+    } catch (e) {
+      S.marcha = null;
+      return decir(e.name === 'QuotaExceededError' ? 'La tarjeta está llena.' : 'No se pudo escribir en la tarjeta. Revise que esté bien puesta y sin la traba de solo lectura, y vuelva a elegirla.');
+    } finally { S.ocupado = false; }
+    const misma = fuentes.find(f => f.misma);
+    if (misma) { S.marcha = null; return decir(`«${misma.nombre}» ya está en la tarjeta: es la misma carpeta de destino. Quítela de la lista.`); }
+  }
+  S.marcha = m; S.fase = 'moviendo';
+  pintar(); scrollTo({top: 0}); despierto(true);
+  const uno = async (it, hacer) => {                  // hace un paso con un archivo y mide cuánto tarda, sin contar las pausas
+    await compuerta(); m.actual = it; m.parcial = 0; m.desde = performance.now();
+    await hacer(it);
+    const x = m.ritmo[m.etapa]; x.ms += performance.now() - m.desde; x.carga += carga(it);
+  };
+  const fallar = (it, e) => { it.estado = e.codigo === 'misma' ? 'listo' : 'error'; it.motivo = motivo(e, it); m.r.fallas.push(it); };
+  let cola = lista;
+  while (cola.length) {
+    m.etapa = 'copiar';
+    const copias = []; let resto = [], liberados = 0;
+    for (let n = 0; n < cola.length; n++) {
+      const it = cola[n];
+      try { await uno(it, S.demo ? demoPaso : copiar); it.estado = 'copiado'; copias.push(it); m.copiados[it.tipo] += it.tam; m.nCopiados++; m.base += carga(it) * .6; }
+      catch (e) {
+        if (e === CANCELADO) break;
+        if (e.name === 'QuotaExceededError' && it.tam < GIGA4) { resto = cola.slice(n); break; }
+        fallar(it, e); m.porComprobar -= carga(it); m.base += carga(it);
+        if (!e.codigo && !(await tarjetaViva())) m.corte = 'sinTarjeta';
+      }
+      m.porCopiar -= carga(it); m.parcial = 0;
+      if (m.corte) break;
+      pintar();
+    }
+    if (m.cancelar || m.corte) break;
+    m.etapa = 'comprobar';
+    for (const it of copias) {
+      try {
+        await uno(it, S.demo ? demoPaso : comprobar);
+        const borrado = seBorra(it), r = m.r;
+        it.estado = 'listo'; it.como = it.repetido ? 'repetido' : borrado ? 'movido' : 'copiado';
+        r[it.como === 'repetido' ? 'repetidos' : it.como === 'movido' ? 'movidos' : 'copiados']++; r.guardado += it.tam; m.nComprobados++;
+        if (borrado) { r.liberado += it.tam; m.quitados[it.tipo] += it.tam; liberados++; } else if (m.modo === 'mover') r[it.fuente.suelta ? 'sueltos' : 'whats']++;
+        it.handle = it.parent = it.dir = it.hCopia = null;   // ya no hacen falta
+      } catch (e) {
+        if (e === CANCELADO) break;
+        fallar(it, e);
+        if (e.codigo === 'distinta') { m.copiados[it.tipo] -= it.tam; if (++m.malas >= 3) m.corte = 'falla'; }
+        else if (!e.codigo && !(await tarjetaViva())) m.corte = 'sinTarjeta';
+      }
+      m.porComprobar -= carga(it); m.base += carga(it) * .4; m.parcial = 0;
+      if (m.corte) break;
+      pintar();
+    }
+    if (m.cancelar || m.corte || !resto.length) break;
+    if (!liberados) { m.corte = 'lleno'; break; }
+    cola = resto;                                       // al borrar originales se hizo lugar: se sigue con el resto
+  }
+  m.actual = null; m.sinPasar = lista.filter(i => i.estado === 'espera' || i.estado === 'copiado').length;
+  m.sinComprobar = lista.filter(i => i.estado === 'copiado').length;
+  despierto(false);
+  if (!S.demo && m.corte !== 'sinTarjeta' && m.nCopiados) m.registro = await guardarRegistro(m);
+  S.fase = 'fin'; pintar(); scrollTo({top: 0});
+}
+
+async function guardarRegistro(m) {
+  const d = m.inicio, nombre = `Mudanza ${d.getFullYear()}-${dos(d.getMonth() + 1)}-${dos(d.getDate())} ${dos(d.getHours())}.${dos(d.getMinutes())}.${dos(d.getSeconds())}.txt`;
+  const donde = it => [it.fuente.nombre, ...it.ruta, it.nombre].join('/');
+  const lineas = [`Mudanza del ${fechaHora(d)}`, `${m.modo === 'mover' ? 'Mover' : 'Copiar'} a «${S.destino.nombre}»`, ''];
+  for (const it of m.lista) {
+    if (it.estado === 'espera') { lineas.push('SIN PASAR' + TAB + donde(it)); continue; }
+    const que = it.estado === 'error' ? `NO PASÓ: ${it.motivo}` : it.estado === 'copiado' ? 'COPIADO SIN COMPROBAR' : it.como === 'movido' ? 'MOVIDO' : it.como === 'copiado' ? 'COPIADO' : 'YA ESTABA';
+    lineas.push([que, it.estado === 'error' ? donde(it) : it.copia || donde(it), peso(it.tam), `fecha original ${fechaHora(new Date(it.fecha))}`].join(TAB));
+  }
+  try {
+    const h = await S.destino.dir.getFileHandle(nombre, {create: true}), w = await h.createWritable();
+    await w.write(String.fromCharCode(65279) + lineas.join(SALTO) + SALTO); await w.close(); return nombre;
+  } catch { await S.destino.dir.removeEntry(nombre).catch(() => {}); return ''; }
+}
+function pausar() {
+  const m = S.marcha;
+  if (m.pausa) { m.desde += performance.now() - m.pausa.desde; m.pausa.seguir(); m.pausa = null; despierto(true); }
+  else { let seguir; const promesa = new Promise(r => seguir = r); m.pausa = {promesa, seguir, desde: performance.now()}; despierto(false); }
+  pintar();
+}
+function cancelar() { const m = S.marcha; m.cancelar = true; if (m.pausa) { m.pausa.seguir(); m.pausa = null; } paso('Terminando con este archivo'); }
+function volver() {
+  for (const f of S.fuentes) f.items = f.items.filter(i => i.estado !== 'listo');
+  S.fuentes = S.fuentes.filter(f => f.items.length);
+  if (S.marcha.corte === 'sinTarjeta' || S.marcha.corte === 'falla') S.destino = null;
+  S.fase = 'elegir'; S.marcha = null; decir(''); pintar(); scrollTo({top: 0});
+}
+
+/* ---------- Demostración, con archivos inventados ---------- */
+const dormir = ms => new Promise(r => setTimeout(r, ms));
+let deuda = 0;
+async function demoPaso(it) {
+  const m = S.marcha, copia = m.etapa === 'copiar';
+  it.repetido = false; paso(copia ? 'Copiando' : 'Comparando');
+  deuda += carga(it) / (m.total + m.cuantos * FIJO) * (copia ? 7500 : 4000);
+  for (const t = Math.max(deuda, 30); deuda > 30; deuda -= 30) { await compuerta(); await dormir(30); sumar(it.tam * 30 / t * .97); }
+}
+function demo() {
+  const azar = (n => () => (n = n * 16807 % 2147483647) / 2147483647)(7);
+  const f = (nombre, grupos) => { const o = {nombre, enTarjeta: nombre, items: [], ocultos: 0, ilegibles: 0, estado: 'lista'};
+    for (const [tipo, n, media, pre, ext] of grupos) for (let i = 1; i <= n; i++) o.items.push({fuente: o, nombre: `${pre}${String(i).padStart(4, '0')}.${ext}`, ruta: [], tipo, tam: Math.round(media * (.4 + 1.2 * azar())), fecha: Date.now(), estado: 'espera'});
+    return o; };
+  Object.assign(S, {demo: true, fase: 'elegir', marcha: null, modo: 'mover', ultima: null, destino: {nombre: 'Respaldo'},
+    fuentes: [f('DCIM', [['foto', 1020, 3.4e6, 'IMG_', 'jpg'], ['video', 46, 1.6e8, 'VID_', 'mp4']]), f('Music', [['audio', 212, 6.2e6, 'Tema ', 'mp3']]), f('Documents', [['doc', 145, 2.1e6, 'Documento ', 'pdf'], ['otro', 37, 1.4e7, 'Archivo ', 'zip']])]});
+  $('modoMover').checked = true; decir(''); pintar(); scrollTo({top: 0});
+}
+function salirDemo() { Object.assign(S, {demo: false, fase: 'elegir', marcha: null, destino: null, fuentes: []}); pintar(); scrollTo({top: 0}); }
+
+/* ---------- Pantalla ---------- */
+const bultos = el => Object.fromEntries(CLAVES.map(k => { const b = document.createElement('span'); b.className = 'bulto'; b.dataset.t = k; b.append(document.createElement('b'), document.createElement('i')); b.firstChild.textContent = TIPOS[k].c; el.append(b); return [k, b]; }));
+const A = bultos($('pilaA')), B = bultos($('pilaB'));
+function apilar(cual, caja, datos, total) {
+  const alto = caja.clientHeight;
+  for (const k of CLAVES) {
+    const p = total ? Math.max(0, datos[k]) / total : 0, h = datos[k] > 0 ? Math.max(4, alto * p) : 0, b = cual[k];
+    b.style.height = `${h}px`; b.toggleAttribute('data-chica', h < 36); b.lastChild.textContent = peso(Math.max(0, datos[k]));
+  }
+}
+const filasTipo = {};
+for (const k of CLAVES) {
+  const li = document.createElement('li'), l = document.createElement('label'), c = document.createElement('input'), n = document.createElement('span'), q = document.createElement('span');
+  l.className = 'tipo'; l.dataset.t = k; c.type = 'checkbox'; c.id = `tipo-${k}`; c.checked = true; n.className = 'nom'; n.textContent = TIPOS[k].n; q.className = 'can'; q.append(document.createElement('b'), document.createTextNode(''));
+  c.onchange = () => { S.tipos[k] = c.checked; pintar(); };
+  l.append(c, n, q); li.append(l); $('tipos').append(li); filasTipo[k] = {li, c, q};
+}
+function elemento(etiqueta, texto, clase) { const e = document.createElement(etiqueta); if (texto) e.textContent = texto; if (clase) e.className = clase; return e; }
+
+let pedido = false;
+function pintar() { if (pedido) return; pedido = true; const f = () => { pedido = false; dibujar(); }; document.hidden ? setTimeout(f, 300) : requestAnimationFrame(f); }
+let firma = '', siguiente = null;
+function dibujar() {
+  const {fase} = S, elegir = fase === 'elegir', m = elegir ? null : S.marcha;
+  document.body.dataset.fase = fase;
+  document.body.toggleAttribute('data-vuela', fase === 'moviendo' && m.etapa === 'copiar' && !m.pausa);
+  $('tiraDemo').hidden = !S.demo;
+  $('verElegir').hidden = !elegir || (!PUEDE && !S.demo); $('verMarcha').hidden = fase !== 'moviendo'; $('verFin').hidden = fase !== 'fin';
+  $('ayuda').hidden = fase === 'moviendo' || (!PUEDE && IOS);
+  $('noPuede').hidden = PUEDE || S.demo;
+  $('ultima').hidden = !S.ultima || !elegir || (S.fuentes.length > 0 && !S.ultima.sigue);
+  $('masArchivos').hidden = S.demo || !PUEDE;
+  for (const b of [$('btnOrigen'), $('btnDestino')]) b.parentElement.hidden = S.demo || !PUEDE;
+  $('pista').hidden = S.demo || !PUEDE || (S.destino && S.fuentes.length > 0);
+  for (const b of [$('tocaOrigen'), $('tocaDestino')]) b.disabled = !elegir || S.demo || !PUEDE;
+
+  // Celular y tarjeta
+  const todos = m ? null : S.fuentes.flatMap(f => f.items), lista = m ? null : elegidos();
+  const vacio = !S.fuentes.some(f => f.items.length);
+  $('vacioA').hidden = !vacio || !!m; $('vacioB').hidden = !!S.destino;
+  $('vacioA').textContent = S.fuentes.some(f => f.estado === 'contando') ? 'Contando…' : PUEDE ? 'Agregue carpetas' : 'Sus archivos';
+  $('vacioB').textContent = PUEDE ? 'Elija la tarjeta' : 'Su tarjeta';
+  $('btnOrigen').textContent = S.fuentes.length ? 'Agregar otra' : 'Agregar carpeta';
+  $('btnDestino').textContent = S.destino ? 'Cambiar tarjeta' : 'Elegir tarjeta';
+  const a = ceros(), b = ceros(); let total;
+  if (m) {
+    total = m.total;
+    for (const k of CLAVES) { b[k] = m.copiados[k]; a[k] = m.porTipo[k] - m.quitados[k]; }
+    if (m.actual && m.etapa === 'copiar') b[m.actual.tipo] += Math.min(m.parcial, m.actual.tam);
+    if (m.actual) $('mesa').dataset.t = m.actual.tipo;
+  } else { for (const i of lista) a[i.tipo] += i.tam; total = CLAVES.reduce((s, k) => s + a[k], 0); }
+  apilar(A, $('pilaA'), a, total); apilar(B, $('pilaB'), b, total);
+  $('nombres').hidden = vacio && !S.destino;
+  const n = S.fuentes.length;
+  const suma = o => CLAVES.reduce((s, k) => s + Math.max(0, o[k]), 0);
+  $('nombreA').textContent = fase === 'fin' ? suma(a) < 1 ? 'Nada por pasar' : `Quedan ${peso(suma(a))}` : m ? `${peso(suma(a))} ${m.modo === 'mover' ? 'por liberar' : 'en total'}` : vacio ? '' : `${peso(total)} en ${n === 1 ? `«${S.fuentes[0].nombre}»` : `${n} carpetas`}`;
+  $('nombreB').textContent = S.destino ? m ? `${peso(suma(b))} en «${S.destino.nombre}»` : `Carpeta «${S.destino.nombre}»` : '';
+
+  if (elegir) dibujarElegir(todos, lista, total);
+  else if (fase === 'moviendo') dibujarMarcha(m);
+  else dibujarFin(m);
+}
+
+function dibujarElegir(todos, lista, total) {
+  $('titulo').textContent = 'Pase todo a la tarjeta';
+  $('bloqueFuentes').hidden = !S.fuentes.length;
+  const nueva = S.fuentes.map(f => [f.nombre, f.items.length, f.estado, f.ocultos, f.ilegibles].join()).join('|');
+  if (nueva !== firma) {
+    firma = nueva;
+    $('fuentes').replaceChildren(...S.fuentes.map(f => {
+      const li = elemento('li'), q = elemento('div', '', 'que'), tam = f.items.reduce((s, i) => s + i.tam, 0);
+      q.append(elemento('b', f.nombre), elemento('span', f.estado === 'error' ? 'No se pudo leer. Quítela y vuelva a agregarla.' :
+        `${f.estado === 'contando' ? 'Contando: ' : ''}${f.items.length ? `${archivos(f.items.length)}, ${peso(tam)}` : f.estado === 'contando' ? '…' : 'No hay archivos para pasar'}${f.suelta ? '. Se copian; los originales quedan' : ''}${f.ilegibles ? `. ${num(f.ilegibles)} no se pudieron leer` : ''}`));
+      li.append(q);
+      if (!S.demo) { const x = elemento('button', '×', 'quitar'); x.setAttribute('aria-label', `Quitar ${f.nombre}`); x.onclick = () => { quitar(f); recordar(); }; li.append(x); }
+      return li;
+    }));
+  }
+  const cu = ceros(), by = ceros(); for (const i of todos) { cu[i.tipo]++; by[i.tipo] += i.tam; }
+  for (const k of CLAVES) { const f = filasTipo[k]; f.li.hidden = !cu[k]; f.c.checked = S.tipos[k]; f.q.firstChild.textContent = peso(by[k]); f.q.lastChild.textContent = archivos(cu[k]); }
+  $('tipos').hidden = !todos.length;
+  $('bloqueModo').hidden = !todos.length;
+  const contando = S.fuentes.some(f => f.estado === 'contando'), c = $('cta');
+  $('barra').hidden = !S.fuentes.length && !S.destino;
+  siguiente = contando ? null : !S.fuentes.length ? agregarCarpeta : !lista.length ? null : !S.destino ? elegirDestino : confirmar;
+  const listo = siguiente === confirmar;
+  c.disabled = !siguiente;
+  c.replaceChildren(contando ? `Contando ${archivos(todos.length)}…` : !S.fuentes.length ? 'Ahora agregue una carpeta' : !lista.length ? 'No hay archivos para pasar' : !S.destino ? 'Ahora elija la tarjeta' : `${S.modo === 'mover' ? 'Mover' : 'Copiar'} ${archivos(lista.length)}`);
+  if (listo) c.append(elemento('small', `${peso(total)} a «${S.destino.nombre}»`));
+}
+
+function dibujarMarcha(m) {
+  $('barra').hidden = $('bloqueModo').hidden = true;
+  const copia = m.etapa === 'copiar', todo = m.total + m.cuantos * FIJO, parte = Math.min(1, (m.base + m.parcial * (copia ? .6 : .4)) / todo), p = Math.min(99, Math.floor(parte * 100));
+  $('titulo').textContent = m.cancelar ? 'Cancelando' : m.pausa ? `En pausa, ${p} %` : `${copia ? 'Copiando' : 'Comprobando'}, ${p} %`;
+  // Cuánto falta: lo que queda de cada etapa, a la velocidad medida. Comparar suele ser bastante más rápido que copiar
+  const ahora = m.pausa ? m.pausa.desde : performance.now(), vel = e => { const x = m.ritmo[e], enEsta = e === m.etapa && m.actual, ms = x.ms + (enEsta ? ahora - m.desde : 0); return ms > 3000 ? (x.carga + (enEsta ? m.parcial : 0)) / ms : 0; };
+  const vc = vel('copiar'), vv = vel('comprobar') || vc * 2.5, ms = (copia ? Math.max(0, m.porCopiar - m.parcial) / vc : 0) + Math.max(0, m.porComprobar - (copia ? 0 : m.parcial)) / vv;
+  $('marchaTitulo').textContent = m.cancelar ? 'Un momento' : m.pausa ? 'En pausa' : isFinite(ms) ? falta(ms) : 'Calculando cuánto falta';
+  $('progreso').setAttribute('aria-valuenow', p); $('progreso').firstChild.style.width = `${parte * 100}%`;
+  $('marchaCuenta').textContent = copia ? `${num(m.nCopiados)} de ${archivos(m.cuantos)} copiados` : `${num(m.nComprobados)} de ${archivos(m.nCopiados)} comprobados`;
+  $('marchaArchivo').textContent = m.actual ? `${m.paso}: ${m.actual.nombre}` : '';
+  $('marchaNota').textContent = m.modo === 'copiar' ? 'Deje esta pantalla abierta y no saque la tarjeta.' : copia ? 'Deje esta pantalla abierta y no saque la tarjeta. Por ahora los originales siguen en su lugar.' : 'Deje esta pantalla abierta y no saque la tarjeta. Cada original se borra cuando su copia salió idéntica.';
+  $('btnPausa').textContent = m.pausa ? 'Seguir' : 'Pausar';
+  $('btnPausa').disabled = $('btnCancelar').disabled = m.cancelar;
+}
+
+function dibujarFin(m) {
+  $('barra').hidden = $('bloqueModo').hidden = true;
+  if (m.dibujado) return; m.dibujado = true;
+  const {r} = m, bien = r.movidos + r.copiados + r.repetidos, mal = r.fallas.filter(i => i.estado === 'error'), pend = mal.length + m.sinPasar;
+  $('titulo').textContent = m.corte === 'lleno' ? 'Se llenó la tarjeta' : m.corte === 'sinTarjeta' ? 'La tarjeta no responde' : m.corte === 'falla' ? 'La tarjeta está fallando' : m.cancelar ? 'Mudanza cancelada' : mal.length ? `Listo, con ${num(mal.length)} ${mal.length === 1 ? 'pendiente' : 'pendientes'}` : 'Listo, ya está en la tarjeta';
+  const cif = (n, t) => { const d = elemento('div'); d.append(elemento('b', n, 'cifra'), elemento('span', t)); return d; };
+  $('finCifras').replaceChildren(cif(num(bien), bien === 1 ? 'archivo en la tarjeta' : 'archivos en la tarjeta'), ...(m.modo === 'mover' ? [cif(peso(r.liberado), 'liberados')] : [cif(peso(r.guardado), 'copiados')]));
+  const t = [];
+  if (m.corte === 'lleno') t.push(ANDROID ? 'No alcanzó el espacio en la tarjeta, o en la memoria del celular, que Chrome usa de paso para cada archivo.' : 'No alcanzó el espacio en la tarjeta.');
+  if (m.corte === 'sinTarjeta') t.push('La app dejó de ver la tarjeta. Revise que esté bien puesta y vuelva a elegirla.');
+  if (m.corte === 'falla') t.push('Varias copias no salieron iguales a su original. La tarjeta puede estar dañada o tener menos espacio del que dice. Pruebe con otra.');
+  if (m.sinPasar) t.push(`${m.sinPasar === 1 ? 'Quedó 1 archivo' : `Quedaron ${archivos(m.sinPasar)}`} sin pasar. ${m.sinPasar === 1 ? 'Sigue' : 'Siguen'} en su lugar.`);
+  if (m.sinComprobar && m.corte !== 'falla') t.push(`${m.sinComprobar === 1 ? '1 ya tiene' : `${num(m.sinComprobar)} ya tienen`} copia en la tarjeta, todavía sin comprobar. Si sigue después, no se vuelven a copiar.`);
+  if (bien) t.push(`Están en la carpeta «${S.destino.nombre}».`);
+  if (r.repetidos) t.push(`${r.repetidos === 1 ? '1 ya estaba en la tarjeta y no se repitió' : `${num(r.repetidos)} ya estaban en la tarjeta y no se repitieron`}.`);
+  if (r.whats) t.push(r.whats === 1 ? 'El de WhatsApp se copió y sigue también en el celular.' : `Los ${num(r.whats)} de WhatsApp se copiaron y siguen también en el celular.`);
+  if (r.sueltos) t.push(r.sueltos === 1 ? 'El archivo suelto se copió; el original quedó en su lugar.' : `Los ${archivos(r.sueltos)} sueltos se copiaron; los originales quedaron en su lugar.`);
+  if (m.registro) t.push(`La lista completa quedó en la tarjeta: «${m.registro}».`);
+  if (bien && !S.demo) t.push('Abra dos o tres archivos desde la tarjeta para confirmar que se ven bien.');
+  $('finTexto').replaceChildren(...t.map(x => elemento('p', x)));
+  const grupos = new Map(); for (const i of r.fallas) (grupos.get(i.motivo) || grupos.set(i.motivo, []).get(i.motivo)).push(i);
+  $('finFallas').replaceChildren(...[...grupos].map(([q, is]) => { const li = elemento('li'); li.append(elemento('b', `${archivos(is.length)}: ${q}.`), elemento('small', is.slice(0, 8).map(i => i.nombre).join(', ') + (is.length > 8 ? ` y ${num(is.length - 8)} más, anotados en el registro` : ''))); return li; }));
+  const re = $('btnReintentar'); re.hidden = !pend || m.corte === 'sinTarjeta' || m.corte === 'falla'; re.textContent = m.cancelar || m.corte ? `Seguir con los que faltan` : `Reintentar ${pend === 1 ? 'el que falta' : `los ${num(pend)} que faltan`}`;
+  $('btnOtra').textContent = S.demo ? 'Salir de la demostración' : m.corte === 'sinTarjeta' || m.corte === 'falla' ? 'Volver al inicio' : 'Pasar otras carpetas';
+}
+
+/* ---------- Arranque ---------- */
+$('btnOrigen').onclick = $('tocaOrigen').onclick = agregarCarpeta;
+$('btnDestino').onclick = $('tocaDestino').onclick = elegirDestino;
+$('btnSueltos').onclick = agregarSueltos;
+$('cta').onclick = () => siguiente?.();
+$('confSi').onclick = confirmado;
+$('confNo').onclick = () => $('confirmar').close();
+$('btnPausa').onclick = pausar;
+$('btnCancelar').onclick = cancelar;
+$('btnReintentar').onclick = () => empezar(S.marcha.lista.filter(i => i.estado !== 'listo'));
+$('btnOtra').onclick = () => S.demo ? salirDemo() : volver();
+$('btnDemo').onclick = demo;
+$('salirDemo').onclick = () => { if (S.marcha && S.fase === 'moviendo') { cancelar(); setTimeout(salirDemo, 120); } else salirDemo(); };
+$('btnUltima').onclick = usarUltima;
+$('cerrarMensaje').onclick = () => decir('');
+for (const r of document.getElementsByName('modo')) r.onchange = () => { S.modo = r.value; pintar(); };
+addEventListener('beforeunload', e => { if (S.fase === 'moviendo' && !S.demo) { e.preventDefault(); e.returnValue = ''; } });
+addEventListener('resize', pintar);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { if (S.fase === 'moviendo' && !S.marcha.pausa) despierto(true); pintar(); } });
+
+document.body.classList.toggle('pc', !ANDROID && !IOS);
+for (const e of document.querySelectorAll('[data-si]')) e.hidden = e.dataset.si !== (ANDROID ? 'android' : 'pc');
+$('pista').textContent = ANDROID ? 'En el selector, toque ☰ para ver la memoria del celular y la tarjeta.' : 'La tarjeta aparece como una unidad más. También sirve un pendrive.';
+$('sueltosTexto').textContent = ANDROID ? 'Para Descargas, que Android no deja elegir entera. Se copian y el original queda.' : 'Para los que están directo en Descargas, Documentos o Escritorio. Se copian y el original queda.';
+if (!PUEDE) {
+  const [t, x] = EMBEBIDA ? ['Esta es una vista previa', 'Para pasar archivos de verdad, abra Mudanza directamente en Chrome (en Android) o en Chrome o Edge (en la PC).'] :
+    IOS ? ['En iPhone y iPad no se puede', 'Apple no permite que una app web entre a las carpetas del teléfono. Use Mudanza en un Android o en una computadora.'] :
+    !isSecureContext ? ['Falta una dirección segura', 'El navegador solo da acceso a las carpetas en páginas que empiezan con https.'] :
+    ANDROID ? ['Ábrala con Chrome', 'Mudanza necesita Chrome 132 o más nuevo. Actualice Chrome desde Play Store y abra la app ahí.'] :
+    ['Ábrala con Chrome o Edge', 'Este navegador no permite que una app entre a las carpetas. Firefox y Safari todavía no lo tienen.'];
+  $('noPuedeTitulo').textContent = t; $('noPuedeTexto').textContent = x;
+} else {
+  bd.leer('ultima').then(u => { if (!u?.destino || !u.fuentes?.length || S.fuentes.length) return; S.ultima = u; $('ultimaTexto').textContent = `${u.fuentes.map(d => nombreDe(d) || 'Unidad').join(', ')} a «${nombreDe(u.destino) || 'Tarjeta'}».`; pintar(); });
+}
+let instalacion = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalacion = e; $('instalar').hidden = false; });
+addEventListener('appinstalled', () => { $('instalar').hidden = true; });
+$('instalar').onclick = async () => { if (!instalacion) return; instalacion.prompt(); await instalacion.userChoice; instalacion = null; $('instalar').hidden = true; };
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+dibujar();
+}
+</script>
+</body>
+</html>
